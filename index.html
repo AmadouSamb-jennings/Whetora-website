@@ -51,7 +51,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(245,242,254,.97);backdro
 <style>
 .hero{padding:28px 0 56px;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:16px}
-.hero h1{font-size:clamp(2.6rem,5.3vw,4.35rem);font-weight:700}
+.hero h1{font-size:clamp(2.3rem,4.5vw,3.7rem);font-weight:700}
 .hero .sub{margin-top:22px;max-width:500px}
 .peek{display:inline-flex;align-items:center;gap:13px;position:relative;z-index:1;padding:9px 20px 9px 10px;border-radius:18px;background:#fff;font-size:15px;line-height:1.3;color:var(--body);box-shadow:0 14px 34px -18px rgba(78,50,188,.55);transition:transform .2s,box-shadow .2s}.peek:hover{transform:translateY(-3px);box-shadow:0 20px 38px -16px rgba(78,50,188,.65)}.peek svg{width:46px;height:46px;padding:7px;border-radius:13px;background:var(--bg)}.peek b{display:block;color:var(--ink);font:600 17px/1.25 "Space Grotesk",sans-serif}.peek svg path{transition:transform .25s}.peek:hover svg path:first-child{transform:translateY(-3px)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
@@ -61,8 +61,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(245,242,254,.97);backdro
 </style>
 <section class="hero"><div class="wrap">
   <div>
-    <h1>The operating system for growth.</h1>
-    <p class="sub">I build systems that find you work, do the research and chase every lead for you. I specialise in subcontractors and refurbishment companies, and work with any business that has a process that keeps breaking.</p>
+    <h1>I build systems that find you work and chase it for you.</h1>
+    <p class="sub">They do the research, line up who to ring and keep following up while you're on the job. I specialise in subcontractors and refurbishment companies, and work with any business that has a process that keeps breaking.</p>
     <div class="ctas"><a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Book a free system audit</a><a class="btn ghost" href="#demos">See it find work</a></div>
     <p class="note">Free, no obligation, and you keep the written plan.</p>
   </div>
@@ -218,6 +218,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .opts button{min-height:66px;padding:12px 20px;border-radius:14px;background:var(--bg);text-align:left;font-weight:500;font-size:16px;transition:background .15s}
 .opts button:hover{background:var(--soft)}
+.mailme{margin-top:22px;padding:18px 20px;border-radius:16px;background:var(--bg)}.mailme label{display:block;font-weight:600;margin-bottom:8px}.mailme div{display:flex;flex-wrap:wrap;gap:8px}.mailme input[type=email]{flex:1 1 220px;min-width:0;height:48px;padding:0 14px;border:0;border-radius:11px;background:#fff;box-shadow:inset 0 0 0 2px var(--soft);font:16px Inter,sans-serif;color:var(--ink)}.mailme input[type=email]:focus{outline:0;box-shadow:inset 0 0 0 2px var(--purple)}.mailme .do{min-height:48px}.mailme p{margin-top:8px;font-size:14px;color:var(--body)}.mailme .bot{position:absolute;left:-9999px}
 .recs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .rec{background:var(--bg);border-radius:18px;padding:12px 22px 24px}.rec img{width:min(100%,250px);margin:0 auto}
 .rec b{display:block;font:600 21px "Space Grotesk",sans-serif}.rec p{margin-top:8px;font-size:16px;color:var(--body)}
@@ -299,6 +300,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 </div></section>
 
 <style>
+.svcs article{display:flex;flex-direction:column}.cost{margin-top:16px;padding:16px 18px;border-radius:16px;background:var(--soft);color:#3A3357;font-size:15px;line-height:1.45}.cost b{display:block;margin-bottom:3px;font:700 24px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:var(--deep)}@media(min-width:521px){.cost{margin-top:auto}.svcs article>p{margin-bottom:16px}}
 .svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 36px;margin-top:48px}
 .svcs img{width:100%}
 .svcs h3{font-size:23px;margin-top:8px}.svcs p{margin-top:8px;color:var(--body);font-size:16px}
@@ -307,14 +309,14 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 </style>
 <section id="services"><div class="wrap">
   <h2>What I build</h2>
-  <p class="sub">Take one, or connect them so an enquiry goes from first call to finished job in one place.</p>
+  <p class="sub">Take one, or connect them so an enquiry goes from first call to finished job in one place. The sums are examples, so swap in your own numbers.</p>
   <div class="svcs">
-    <article><img src="img/leads.svg" width="400" height="280" alt=""><h3>Lead finding</h3><p>Finds the projects and companies worth your time, with the right person to contact.</p></article>
-    <article><img src="img/voice.svg" width="400" height="280" alt=""><h3>24/7 call answering</h3><p>Picks up when you can't, takes the details, books the job and passes tricky calls to you.</p></article>
-    <article><img src="img/crm.svg" width="400" height="280" alt=""><h3>CRM and quote follow-up</h3><p>Logs enquiries, sends quotes and chases them, built around how you already sell.</p></article>
-    <article><img src="img/reviews.svg" width="400" height="280" alt=""><h3>Reviews and past clients</h3><p>Asks for a review after every job, and turns old customers into new work.</p></article>
-    <article><img src="img/content.svg" width="400" height="280" alt=""><h3>Content</h3><p>Turns one idea into weeks of posts that sound like you, scheduled across your channels.</p></article>
-    <article><img src="img/custom.svg" width="400" height="280" alt=""><h3>Websites and custom builds</h3><p>Websites, dashboards and portals, plus the links that get your tools talking to each other.</p></article>
+    <article><img src="img/leads.svg" width="400" height="280" alt=""><h3>Lead finding</h3><p>Finds the projects and companies worth your time, with the right person to contact.</p><div class="cost"><b>£40,000 a year</b>Miss one £10,000 job every three months and that's what goes to someone else.</div></article>
+    <article><img src="img/voice.svg" width="400" height="280" alt=""><h3>24/7 call answering</h3><p>Picks up when you can't, takes the details, books the job and passes tricky calls to you.</p><div class="cost"><b>£60,000 a year</b>Miss three calls a month. If one of them each month was a £5,000 job, that's what you've lost.</div></article>
+    <article><img src="img/crm.svg" width="400" height="280" alt=""><h3>CRM and quote follow-up</h3><p>Logs enquiries, sends quotes and chases them, built around how you already sell.</p><div class="cost"><b>£80,000 waiting</b>That's ten £8,000 quotes nobody has chased. Some only need a phone call.</div></article>
+    <article><img src="img/reviews.svg" width="400" height="280" alt=""><h3>Reviews and past clients</h3><p>Asks for a review after every job, and turns old customers into new work.</p><div class="cost"><b>£10,000 sitting there</b>Say you have 50 past customers. That's one in ten coming back for a £2,000 job.</div></article>
+    <article><img src="img/content.svg" width="400" height="280" alt=""><h3>Content</h3><p>Turns one idea into weeks of posts that sound like you, scheduled across your channels.</p><div class="cost"><b>13 working days a year</b>That's what two hours a week writing posts adds up to.</div></article>
+    <article><img src="img/custom.svg" width="400" height="280" alt=""><h3>Websites and custom builds</h3><p>Websites, dashboards and portals, plus the links that get your tools talking to each other.</p><div class="cost"><b>Nearly 6 weeks a year</b>That's one hour a day of copying things from one app to another.</div></article>
   </div>
 </div></section>
 
@@ -334,6 +336,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <img src="img/leads.svg" width="400" height="280" alt="">
 </div></section>
 </main>
+<form name="audit-results" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="email" name="email"><input name="audit"><textarea name="results"></textarea><textarea name="answers"></textarea><input name="bot-field"></form>
 <footer><div class="wrap"><span>© 2026 Whetora AI Systems, Canterbury, UK</span><a href="mailto:aj@whetora.com">aj@whetora.com</a></div></footer>
 
 <script>
@@ -602,9 +605,14 @@ const drawAudit=f=>{const n=ans.length,A=root;
  else{const pts={},why={};ans.forEach((a,q)=>{const o=qs[q][1][a];Object.entries(o[1]||{}).forEach(([k,p])=>{pts[k]=(pts[k]||0)+p;if(o[2]&&p>=(why[k]?.[0]||0))why[k]=[p,o[2]]})});
   const top=Object.keys(pts).filter(k=>pts[k]>=2&&why[k]).sort((a,b)=>pts[b]-pts[a]).slice(0,2);
   A.innerHTML=(top.length?`<h4 tabindex="-1">Based on your answers, I'd start with ${top.length>1?'these two':'this'}.</h4><div class="recs">${top.map(k=>`<div class="rec"><img src="img/${svc[k][1]}.svg" width="400" height="280" alt=""><b>${svc[k][0]}</b><p>${why[k][1]}</p>${svc[k][2]?`<button class="do alt see" data-see="${svc[k][2]}">See it in the demo</button>`:''}</div>`).join('')}</div>`:`<h4 tabindex="-1">You've already got the basics covered.</h4><p style="font-size:17px" class="mute">Nothing in your answers points to an obvious leak. If something still feels slower than it should, it's worth a proper look together.</p>`)+
-  `<div class="fin"><p>Seven questions only show so much. In a free 30-minute audit we go through it properly, and you keep the written plan.</p><a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Book your free 30-minute audit</a><button class="do alt" data-restart style="min-height:52px">Start again</button></div>`}
+  `<form class="mailme"><label for="${id}-em">Want a copy? Leave your email.</label><div><input type="email" id="${id}-em" name="email" required autocomplete="email" placeholder="you@company.co.uk"><button class="do" type="submit">Email me my results</button></div><input class="bot" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true"><p role="status">Your answers come to me and I'll send your results over myself. No mailing list.</p></form><div class="fin"><p>Seven questions only show so much. In a free 30-minute audit we go through it properly, and you keep the written plan.</p><a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Book your free 30-minute audit</a><button class="do alt" data-restart style="min-height:52px">Start again</button></div>`}
  if(f){A.querySelector('h4').focus({preventScroll:true});const y=root.getBoundingClientRect().top;if(y<72||y>innerHeight*.6)scrollTo({top:scrollY+y-100})}};
-root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.see){see(b.dataset.see);return}if(b.dataset.a)ans.push(+b.dataset.a);else if('back' in b.dataset)ans.pop();else ans=[];drawAudit(1)});
+/* sends to Netlify Forms; the hidden form in the page body tells Netlify which fields to expect */
+root.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button'),n=f.querySelector('p'),em=f.email.value.trim();b.disabled=true;b.textContent='Sending';
+ const data={'form-name':'audit-results',email:em,audit:{audit:'Quick audit','audit-sub':'Subcontractor','audit-ref':'Refurbishment'}[id],results:[...root.querySelectorAll('.rec')].map(x=>x.querySelector('b').textContent+': '+x.querySelector('p').textContent).join('\n')||'Basics covered',answers:ans.map((a,i)=>qs[i][0]+' '+qs[i][1][a][0]).join('\n'),'bot-field':f['bot-field'].value};
+ try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data)});if(!r.ok)throw 0;f.innerHTML='<p role="status" style="margin:0;font-size:16px"></p>';f.firstChild.textContent=`Got it. I'll send your results to ${em}.`}
+ catch{b.disabled=false;b.textContent='Try again';n.innerHTML='That didn\'t send. Try again, or email me at <a href="mailto:aj@whetora.com">aj@whetora.com</a>.'}});
+root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.type==='submit'&&b.closest('form'))return;if(b.dataset.see){see(b.dataset.see);return}if(b.dataset.a)ans.push(+b.dataset.a);else if('back' in b.dataset)ans.pop();else ans=[];drawAudit(1)});
 drawAudit()};
 const jump=(app,panel)=>k=>document.querySelector(`#${panel} [data-app=${app}][data-to=${k}]`).click();
 makeAudit('audit',anySvc,anyQs);makeAudit('audit-sub',subSvc,subQs,jump('sub','subcontractors'));makeAudit('audit-ref',refSvc,refQs,k=>{planTab(k);$('refurbishment').querySelector('.screen').scrollIntoView()});
