@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talk to an AI receptionist | Whetora AI Systems</title>
+<meta name="description" content="Pick a business and have a live call with its AI receptionist, right in your browser. Built by Whetora.">
+<meta name="claude:search" content="Voice agent demo page for Whetora AI Systems. Visitors pick one of five made-up businesses and hold a short live call with its AI receptionist. Purple page with a white call card.">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:"Space Grotesk";src:url(fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--bg:#F5F2FE;--ink:#17132B;--body:#4A4463;--purple:#6A4CE0;--deep:#4E32BC;--mid:#8F70F7;--soft:#D9CEFF;--line:#DED6F6;--pink:#F2679B}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2rem,4.2vw,3rem)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--mid);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:14px;font-weight:600;font-size:16px;transition:background .2s,color .2s}
+.main{background:var(--purple);color:#fff}.main:hover{background:var(--deep)}
+.ghost{background:#fff;color:var(--ink)}.ghost:hover{background:var(--soft)}
+section{padding:104px 0}
+.sub{margin-top:16px;max-width:600px;color:var(--body);font-size:18px}
+@media(max-width:700px){section{padding:72px 0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(245,242,254,.97);backdrop-filter:blur(14px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font:600 22px "Space Grotesk",sans-serif;letter-spacing:-.03em}
+.logo img{width:42px}
+.links{display:flex;gap:32px;font-size:15px;font-weight:500;color:var(--body)}.links a:hover{color:var(--purple)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;white-space:nowrap}
+@media(max-width:820px){.links{display:none}}
+.links [aria-current]{color:var(--purple)}
+</style>
+<header><div class="wrap nav">
+  <a href="index.html#top" class="logo"><img src="img/logo.png" alt="" width="250" height="150">Whetora</a>
+  <nav class="links" aria-label="Main"><a href="index.html#who">Who it's for</a><a href="index.html#demos">Demos</a><a href="agents.html" aria-current="page">Voice agents</a><a href="index.html#services">What I build</a><a href="index.html#how">How it works</a></nav>
+  <a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Book a call</a>
+</div></header>
+
+<main>
+<style>
+#talk-to-one{background:var(--purple);color:#fff;padding:72px 0 96px}
+#talk-to-one h1{font-size:clamp(2.3rem,4.6vw,3.6rem)}
+.talkg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+#talk-to-one .sub{color:#EDE7FF}
+.picks{display:grid;gap:8px;margin-top:28px}
+.picks button{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:58px;padding:0 20px;border-radius:14px;background:rgba(255,255,255,.13);text-align:left;font-weight:600;transition:background .15s}
+.picks button:hover{background:rgba(255,255,255,.22)}.picks [aria-pressed=true]{background:#fff;color:var(--ink)}
+.picks small{font-size:14px;font-weight:400;opacity:.85}.picks button:disabled{cursor:default}.picks button:disabled:not([aria-pressed=true]){opacity:.5}
+.phone{background:#fff;color:var(--ink);border-radius:28px;padding:30px;font-size:16px;line-height:1.5}
+.ph{display:flex;align-items:center;gap:16px}.ph i{flex:none;width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--deep);font:700 27px "Space Grotesk",sans-serif}
+.ph h2{font-size:25px}.ph span{color:var(--body)}
+.phone.speaking .ph i{background:var(--pink);color:#fff;animation:beat 1s ease-in-out infinite}@keyframes beat{50%{box-shadow:0 0 0 12px rgba(242,103,155,.22)}}
+.phone dl{display:grid;gap:12px;margin:22px 0}.phone dt{font-size:14px;color:var(--body)}.phone dd{font-weight:500}
+.phone .asks{list-style:none;display:grid;gap:7px}.phone .asks li{background:var(--bg);border-radius:11px;padding:10px 14px;font-size:15px}
+.words{height:270px;overflow-y:auto;display:grid;gap:8px;align-content:start;margin:22px 0 0}.words p{background:var(--bg);border-radius:14px;padding:11px 15px;max-width:86%;justify-self:start}.words .me{background:var(--soft);justify-self:end}
+.callb{display:block;width:100%;min-height:58px;margin-top:22px;border-radius:16px;background:var(--purple);color:#fff;font-weight:600;font-size:17px}.callb:hover{background:var(--deep)}.callb.live{background:#C22D66}.callb:disabled{background:var(--bg);color:var(--body);cursor:default}
+.phone .small{margin-top:12px;font-size:14px;color:var(--body);text-align:center}
+@media(max-width:900px){.talkg{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media(max-width:560px){.phone{padding:22px 18px}.picks small{display:none}.picks button{min-height:52px}}
+</style>
+<section id="talk-to-one"><div class="wrap talkg">
+  <div><h1>Pick a business. Then give it a call.</h1>
+    <p class="sub">Each one answers as a receptionist for that kind of company. Ask it what your customers would ask you.</p>
+    <div class="picks" id="picks"></div></div>
+  <div class="phone" id="phone"><div id="pinfo"></div><button class="callb" id="callb">Start the call</button><p class="small" id="cnote" aria-live="polite"></p></div>
+</div></section>
+
+<style>
+.after{padding:80px 0}.after .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
+.after .sub{margin-top:12px}footer{background:var(--ink);color:#C5BDE4;padding:30px 0;font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<section class="after"><div class="wrap">
+  <div><h2>Want one that knows your business?</h2><p class="sub">Your services, your hours, your way of answering. I'll build a demo for you before you spend a penny.</p></div>
+  <a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Book a free 30-minute audit</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Whetora AI Systems, Canterbury, UK</span><a href="mailto:aj@whetora.com">aj@whetora.com</a></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+/* voice demo: paste the PUBLIC Vapi key and one assistant ID per business. Never put a private key here. */
+const VAPI={key:'',ids:{electrical:'af530c21-4e06-4b57-b24d-010d48817c3b',refurb:'371c2a5b-c1d6-4f3a-83ea-98f5a7791ba9',accounts:'fddc7b31-dfde-4545-aaae-f53601e2047f',maker:'86ec4602-c7ee-4979-b95e-2a7e476362c7',lettings:'b62550b9-b7f7-4e80-89c2-a6109dfe3c4d'},maxSeconds:180,callsPerDay:3};
+const agents=[{"k": "electrical", "t": "Electrical contractor", "co": "Northgate Electrical", "who": "Ellie", "does": "Rewires, fuse boards, fit-outs, testing and emergency call-outs across Kent.", "hrs": "Monday to Friday, 7:30am to 5pm, with an emergency line out of hours", "ask": ["Can someone quote for rewiring my office?", "My fuse board keeps tripping. What should I do?", "Are you free to price a job next week?"]}, {"k": "refurb", "t": "Refurbishment company", "co": "Fernhill Refurbishment", "who": "James", "does": "Office, hotel, shop and clinic refurbishments, managed from start to finish.", "hrs": "Monday to Friday, 8am to 5:30pm", "ask": ["We want to refurbish two floors of offices.", "Can you work around our staff?", "How soon could you come and look?"]}, {"k": "accounts", "t": "Accountancy firm", "co": "Calder & Rowe Accountants", "who": "Sophie", "does": "Year-end accounts, tax returns, VAT, payroll and bookkeeping for small businesses.", "hrs": "Monday to Friday, 9am to 5:30pm", "ask": ["I've just gone limited. Can you help?", "Do you do payroll?", "Can I speak to someone about my tax return?"]}, {"k": "maker", "t": "Manufacturer", "co": "Seabrook Steelworks", "who": "Dan", "does": "Steel brackets, frames and made-to-order parts, delivered across the UK and Europe.", "hrs": "Monday to Friday, 8am to 4:30pm", "ask": ["Can you make 500 brackets a month?", "What's your lead time?", "Do you deliver to Europe?"]}, {"k": "lettings", "t": "Letting agent", "co": "Pilgrim Lettings", "who": "Grace", "does": "Lettings and property management for landlords and tenants in Canterbury.", "hrs": "Monday to Saturday, 9am to 5:30pm", "ask": ["My boiler has stopped working.", "I'd like to view a two-bed flat.", "I'm a landlord. What do you offer?"]}];
+const small='You\'ll be talking to an AI, and calls may be recorded, so don\'t share anything private. Each call lasts up to three minutes.';
+let ag=0,call='idle',vapi=null,cut=0,said2=[];
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const drawTalk=(note)=>{const a=agents[ag],on=call!=='idle';
+ $('picks').innerHTML=agents.map((x,i)=>`<button data-g="${i}" aria-pressed="${i===ag}" ${on?'disabled':''}>${x.t}<small>${x.co}</small></button>`).join('');
+ $('pinfo').innerHTML=`<div class="ph"><i style="font-style:normal">${a.who[0]}</i><div><h2>${a.co}</h2><span>${call==='live'?`On the phone with ${a.who}`:call==='joining'?`Ringing ${a.who}`:`${a.who}, receptionist`}</span></div></div>`+(on?`<div class="words" id="words">${said2.map(w=>`<p class="${w.me?'me':''}">${esc(w.t)}</p>`).join('')}</div>`:`<dl><div><dt>What they do</dt><dd>${a.does}</dd></div><div><dt>Open</dt><dd>${a.hrs}</dd></div></dl><p style="font-size:14px;color:var(--body);margin-bottom:6px">Try asking</p><ul class="asks">${a.ask.map(q=>`<li>"${q}"</li>`).join('')}</ul>`);
+ const b=$('callb');b.textContent=call==='live'?'End the call':call==='joining'?'Connecting':`Call ${a.co}`;b.disabled=call==='joining';b.classList.toggle('live',call==='live');$('cnote').textContent=note||small;const w=$('words');if(w)w.scrollTop=w.scrollHeight};
+const over=n=>{clearTimeout(cut);call='idle';said2=[];$('phone').classList.remove('speaking');drawTalk(n)};
+/* a light limit per browser; the hard limits live in Vapi (locked key, 3-minute cap, prepaid credit) */
+const today=()=>new Date().toLocaleDateString('en-CA');
+const used=()=>{try{const u=JSON.parse(localStorage.getItem('wh-calls')||'{}');return u.d===today()?u.n:0}catch{return 0}};
+const count=()=>{try{localStorage.setItem('wh-calls',JSON.stringify({d:today(),n:used()+1}))}catch{}};
+const ring=async()=>{if(used()>=VAPI.callsPerDay){drawTalk('That\'s your three test calls for today. Book a call with me and I\'ll build you one to try.');return}
+ const id=VAPI.ids[agents[ag].k];if(!VAPI.key||!id){drawTalk('The voice agent isn\'t connected yet.');return}
+ call='joining';said2=[];drawTalk('Allow the microphone when your browser asks.');
+ try{if(!window.Vapi)await new Promise((ok,no)=>{const x=document.createElement('script');x.src='js/vapi.js';x.onload=ok;x.onerror=no;document.head.append(x)});
+  if(!vapi){vapi=new window.Vapi(VAPI.key);
+   vapi.on('call-start',()=>{call='live';count();drawTalk();cut=setTimeout(()=>vapi.stop(),VAPI.maxSeconds*1000)});
+   vapi.on('call-end',()=>over('Call ended. Want one that knows your business? Book a call and I\'ll show you.'));
+   vapi.on('speech-start',()=>$('phone').classList.add('speaking'));vapi.on('speech-end',()=>$('phone').classList.remove('speaking'));
+   vapi.on('message',m=>{if(m.type==='transcript'&&m.transcriptType==='final'&&call!=='idle'){const me=m.role==='user',l=said2.at(-1);if(l&&l.me===me)l.t+=' '+m.transcript;else said2.push({me,t:m.transcript});drawTalk()}});
+   vapi.on('error',()=>{if(call!=='idle')over('That didn\'t connect. Check the microphone is allowed, then try again.')})}
+  const c=await vapi.start(id,{maxDurationSeconds:VAPI.maxSeconds});if(!c&&call==='joining')over('That didn\'t connect. Check the microphone is allowed, then try again.')
+ }catch{over('That didn\'t connect. Check the microphone is allowed, then try again.')}};
+$('picks').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&call==='idle'){ag=+b.dataset.g;drawTalk();document.querySelector(`[data-g="${ag}"]`).focus({preventScroll:true})}});
+$('callb').addEventListener('click',()=>call==='live'?vapi.stop():call==='idle'&&ring());
+addEventListener('pagehide',()=>{if(vapi&&call!=='idle')vapi.stop()});
+drawTalk();
+}
+</script>
+</body>
+</html>
