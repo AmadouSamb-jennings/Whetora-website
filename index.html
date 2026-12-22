@@ -85,35 +85,35 @@ header{position:sticky;top:0;z-index:20;background:rgba(245,242,254,.97);backdro
   <h2>Which one sounds like you?</h2>
   <div class="doors">
     <a class="door" href="#subcontractors" data-go="subcontractors"><img src="img/subcontractors.svg" width="420" height="300" alt=""><h3>Subcontractors</h3><p>Find work early, know who to ring and never forget to follow up.</p><span>See it find you work</span></a>
-    <a class="door" href="#refurbishment" data-go="refurbishment"><img src="img/refurbishment.svg" width="420" height="300" alt=""><h3>Refurbishment companies</h3><p>Spot buildings about to be refurbished, and get in before they ask three other firms.</p><span>See it find you work</span></a>
+    <a class="door" href="#refurbishment" data-go="refurbishment"><img src="img/refurbishment.svg" width="420" height="300" alt=""><h3>Refurbishment companies</h3><p>Go from a site visit to a priced proposal while the client is still keen.</p><span>Price a refurb</span></a>
     <a class="door" href="#everyone-else" data-go="everyone-else"><img src="img/other.svg" width="420" height="300" alt=""><h3>Something else?</h3><p>Manufacturers, accountants, service businesses. Find out where you're losing time and money.</p><span>Take the quick audit</span></a>
   </div>
 </div></section>
 
 <style>
 #demos{background:radial-gradient(900px 620px at 50% 46%,#4A32A8 0,rgba(74,50,168,0) 70%),var(--ink);color:#fff}
-#demos>.wrap{max-width:1320px}#demos h2{font-size:clamp(2.3rem,5.4vw,4.2rem);max-width:900px}#demos .sub{font-size:19px;max-width:640px}
-.wins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.wins button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:22px;border-radius:20px;background:#241D45;color:#C5BDE4;font-size:16px;line-height:1.45;transition:background .2s,color .2s}
-.wins button:hover{background:#322860}.wins b{display:block;color:#fff;font:600 22px/1.15 "Space Grotesk",sans-serif;letter-spacing:-.02em;margin:16px 0 7px}
-.wins svg{width:46px;height:46px;padding:11px;border-radius:13px;background:var(--purple);fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.wins button.on{background:var(--soft);color:#3A3357}.wins .on b{color:var(--ink)}
-.skip{margin:-14px 0 20px;color:#C5BDE4}.skip a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:4px;display:inline-block;padding:9px 0}
+#demos>.wrap{max-width:1320px}#demos h2{font-size:clamp(2.1rem,4.4vw,3.3rem);max-width:900px}#demos .sub{font-size:19px;max-width:640px}
+.wins{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.wins button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 15px;border-radius:12px;background:#2A2350;color:#D9CEFF;font-weight:500;font-size:15px;transition:background .2s}
+.wins button:hover:not(.on){background:#3B3266}.wins button.on{background:var(--soft);color:var(--ink)}
+.wins svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.skip{margin-left:auto;color:#fff;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px;padding:10px 0}
 .aud{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:44px;align-items:center;margin-top:88px;scroll-margin-top:100px}.aud h3{font-size:clamp(2rem,3.6vw,3rem)}.aud p{margin-top:16px}.aud>div:first-child>p{color:#C5BDE4;font-size:18px}.aud .screen{margin:0}
 .rec .see{margin-top:14px}
 @media(max-width:1000px){.aud{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:64px}}
 .ask{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:28px}.ask p{max-width:640px;color:#C5BDE4}.ask .btn{flex:none}
 @media(max-width:1000px){.wins{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.wins{gap:8px}.wins button{padding:16px 14px;font-size:15px}.wins b{font-size:18px;margin-top:12px}.wins svg{width:40px;height:40px;padding:9px}.ask{display:block}.ask .btn{width:100%;margin-top:18px}}
+#subcontractors .screen{scroll-margin-top:64px}
+@media(max-width:560px){.wins{display:grid;grid-template-columns:1fr 1fr}.wins button{padding:0 11px;font-size:14px;gap:6px}.skip{margin:0;grid-column:span 2}.ask{display:block}.ask .btn{width:100%;margin-top:18px}}
 #demos .sub{color:#C5BDE4}
 .tabs{display:flex;gap:8px;margin-top:32px}
 .tabs button{min-height:44px;padding:0 18px;border-radius:12px;font-weight:600;font-size:15px;background:#2A2350;color:#D9CEFF}
 .tabs button:hover:not([aria-selected=true]){background:#3B3266}#demos{scroll-margin-top:-18px}.tabs [aria-selected=true]{background:var(--soft);color:var(--ink)}
-.panel{margin-top:40px;scroll-margin-top:170px}.panel[hidden]{display:none}
-.panel>h3{font-size:clamp(1.6rem,2.8vw,2.1rem)}.board{padding:0!important}.said{margin:14px 0 0!important}.ctrl{padding:0 0 14px!important}.view .col{background:#fff}.view .cardj{background:var(--bg)}.view .won .cardj{background:var(--purple)}
+.panel{margin-top:20px;scroll-margin-top:170px}.panel[hidden]{display:none}
+.panel>h3{font-size:clamp(1.6rem,2.8vw,2.1rem)}
 .panel>p{margin-top:12px;max-width:680px;color:#C5BDE4}
 .panel>.btn{margin-top:24px}
-.screen{margin-top:20px;box-shadow:0 0 0 1px rgba(217,206,255,.22),0 50px 120px -30px rgba(143,112,247,.6);background:#fff;color:var(--ink);border-radius:24px;overflow:hidden;font-size:15px;line-height:1.45}
+.screen{margin-top:16px;scroll-margin-top:84px;box-shadow:0 0 0 1px rgba(217,206,255,.22),0 50px 120px -30px rgba(143,112,247,.6);background:#fff;color:var(--ink);border-radius:24px;overflow:hidden;font-size:15px;line-height:1.45}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 24px;font:600 18px "Space Grotesk",sans-serif;border-bottom:1px solid var(--line)}
 .bar small{font:500 14px Inter,sans-serif;color:var(--body);background:var(--bg);padding:5px 11px;border-radius:8px;white-space:nowrap}
 .screen h4{font:600 18px "Space Grotesk",sans-serif;margin-bottom:10px}
@@ -179,19 +179,24 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 @media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.side{border-right:0;border-bottom:1px solid var(--line);padding:10px}.side div{position:static;grid-template-columns:1fr 1fr}.side button{padding:0 10px;gap:8px;font-size:14px}.view{padding:20px 14px}.two{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:1fr 1fr;gap:8px}.fol{display:block}.fol .acts{margin-top:12px}}
 @media(max-width:560px){.bx{padding:16px}.jobc{padding:14px;gap:12px;align-items:flex-start}.jobc .val{text-align:left;margin-top:8px}.jobc .val small{display:inline}.jobc{flex-wrap:wrap}.jobc>span:nth-child(2){flex:1 1 60%}.jobc .val{flex:1 1 100%;margin:0 0 0 64px}.top{align-items:flex-start;gap:14px}.ring.big{width:64px;height:64px;font-size:22px}.view h3{font-size:24px}.stepsb button{font-size:13px;padding:6px 1px}.pipe{grid-template-columns:repeat(3,minmax(0,1fr))}.doc{padding:18px 14px}.lines .rt{display:none}.reach b,.mail dd{font-size:14px}.dh strong{font-size:17px}.dh{font-size:14px;gap:10px}.sum.fin2{font-size:18px}.inc{grid-template-columns:minmax(0,1fr)}}
 
-/* refurbishment board */
-.ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:18px 24px}
-.ctrl strong{font:700 24px "Space Grotesk",sans-serif;margin-right:auto}
-.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:0 24px}
-.col{background:var(--bg);border-radius:16px;padding:12px;min-height:290px}
-.col h4{font-size:16px;margin:2px 4px 2px}.col>small{display:block;margin:0 4px 10px;font-size:14px;color:var(--body)}
-.cardj{background:#fff;border-radius:12px;padding:12px;margin-bottom:8px;border:2px solid transparent}
-.cardj b{display:block}.cardj em{font-style:normal;font-weight:600;color:var(--deep)}
-.cardj.moved{border-color:var(--pink);animation:pop .45s ease-out}
-@keyframes pop{from{transform:translateX(-26px);opacity:.2}}
-.col.won .cardj{background:var(--purple);color:#fff}.col.won em{color:#fff}
-.said{margin:16px 24px 24px;padding:18px;border-radius:16px;background:var(--ink);color:#EDE7FF;min-height:92px}.said b{display:block;color:#fff;font-size:16px;margin-bottom:4px}
-@media(max-width:800px){.board{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0 12px}.col{min-height:170px;padding:10px}.ctrl{padding:14px 16px}.ctrl strong{width:100%}.said{margin:12px}}
+/* refurbishment planner */
+.pl{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
+.room{background:linear-gradient(#EFEAFD,#F8F6FF);padding:18px 22px;display:flex;flex-direction:column;justify-content:center;text-align:center}.room svg{width:100%;height:auto;display:block}
+.pop{animation:drop .45s cubic-bezier(.2,1.3,.5,1)}@keyframes drop{from{transform:translateY(-22px);opacity:0}}
+.set{padding:26px 28px}.set h4{margin:0 0 9px}.set h4:not(:first-child){margin-top:20px}
+.pickr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.pickr button,.ticks button{min-height:46px;padding:0 12px;border-radius:11px;background:var(--bg);font-weight:500}
+.pickr button:hover:not([aria-pressed=true]),.ticks button:hover:not([aria-pressed=true]){background:#E6DEFF}.pickr [aria-pressed=true]{background:var(--purple);color:#fff}
+.ticks{display:grid;grid-template-columns:1fr 1fr;gap:7px}.ticks button{display:flex;align-items:center;gap:10px;text-align:left}
+.ticks i{flex:none;width:22px;height:22px;border-radius:7px;background:#fff;box-shadow:inset 0 0 0 2px #C9B9FF;display:grid;place-items:center;font:700 14px/1 Inter,sans-serif;color:#fff}
+.ticks [aria-pressed=true]{background:var(--soft)}.ticks [aria-pressed=true] i{background:var(--purple);box-shadow:none}
+.res{padding:24px 28px 28px;background:#F6F4FC;border-top:1px solid var(--line)}
+.key{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:12px}.key div{background:#fff;border-radius:16px;padding:16px 20px;color:var(--body)}.key b{display:block;color:var(--ink);font:700 clamp(1.4rem,2.6vw,2rem)/1.15 "Space Grotesk",sans-serif;letter-spacing:-.03em}.key div:first-child{background:var(--purple);color:#EDE7FF}.key div:first-child b{color:#fff}
+.rtab{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 14px}.rtab button{min-height:44px;padding:0 16px;border-radius:11px;background:#fff;font-weight:600}.rtab button:hover:not([aria-selected=true]){background:#E6DEFF}.rtab [aria-selected=true]{background:var(--ink);color:#fff}
+.gan{display:grid;gap:7px}.gan>div{display:grid;grid-template-columns:210px minmax(0,1fr);align-items:center;gap:14px}.gan b{display:block}.gan .tr{height:38px;border-radius:9px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/var(--n) - 1px),#EDE8FA calc(100%/var(--n) - 1px) calc(100%/var(--n))),#fff;position:relative}
+.gan .tr i{position:absolute;top:5px;bottom:5px;left:var(--l);width:var(--w);border-radius:7px;background:var(--mid);transition:left .35s,width .35s}.gan>div:nth-child(3n+2) .tr i{background:var(--pink)}.gan>div:nth-child(3n) .tr i{background:var(--purple)}
+.letter{white-space:pre-line;max-width:760px}.letter ul{white-space:normal;margin:0;padding-left:20px}
+@media(max-width:900px){.pl{grid-template-columns:minmax(0,1fr)}.set,.res{padding:20px 16px}}
+@media(max-width:560px){.key{grid-template-columns:1fr 1fr;gap:8px}.key div{padding:13px 14px;font-size:14px}.key div:first-child{grid-column:span 2}.ticks button{font-size:14px;padding:6px 9px;gap:8px;line-height:1.25}.pickr button{padding:0 4px;font-size:14px}.gan>div{grid-template-columns:minmax(0,1fr);gap:4px}.rtab button{padding:0 12px;font-size:14px}}
 
 /* audit */
 .audit{padding:36px 40px 40px;min-height:470px}
@@ -218,8 +223,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
   </div>
 
   <div class="panel" role="tabpanel" id="subcontractors" aria-labelledby="t-subcontractors">
-    <p class="skip">Short on time? <a href="#audit-sub-wrap">Take the one-minute audit instead</a></p>
-    <div class="wins"><button data-app="sub" data-to="find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 100 14 7 7 0 000-14zM16.5 16.5L21 21"/></svg><b>Finds you work</b><span>Planning, tenders and contractor news, checked every night.</span></button><button data-app="sub" data-to="job"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 10a2 2 0 104 0 2 2 0 00-4 0M7 16c1-2 5-2 6 0M15 10h3M15 14h3"/></svg><b>Does the research</b><span>Who is running the job, how to reach them and what it is worth.</span></button><button data-app="sub" data-to="follow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0114-5l2 2M20 4v5h-5M20 12a8 8 0 01-14 5l-2-2M4 20v-5h5"/></svg><b>Chases it for you</b><span>Emails written, calls lined up, and replies passed to you.</span></button><button data-app="sub" data-to="quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg><b>Gets the price ready</b><span>Quotes drafted from your own rates, for you to approve.</span></button></div>
+    <div class="wins"><button data-app="sub" data-to="find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 100 14 7 7 0 000-14zM16.5 16.5L21 21"/></svg>Finds you work</button><button data-app="sub" data-to="job"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 10a2 2 0 104 0 2 2 0 00-4 0M7 16c1-2 5-2 6 0M15 10h3M15 14h3"/></svg>Does the research</button><button data-app="sub" data-to="follow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0114-5l2 2M20 4v5h-5M20 12a8 8 0 01-14 5l-2-2M4 20v-5h5"/></svg>Chases it for you</button><button data-app="sub" data-to="quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg>Gets the price ready</button><a class="skip" href="#audit-sub-wrap">Or take the 1-minute audit</a></div>
     <div class="screen"><div class="bar"><span class="firm"><i>N</i>Northgate Electrical</span><small>Sample data</small></div>
       <div class="app" id="app-sub"><nav class="side" aria-label="Demo screens"></nav><div class="view"></div></div></div>
     <div class="aud" id="audit-sub-wrap"><div><h3>Where are you losing work?</h3><p>You might be great at quoting and still be short of jobs, or the other way round. Seven quick questions, about a minute, no email needed.</p></div><div class="screen"><div class="audit" id="audit-sub"></div></div></div>
@@ -227,12 +231,12 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
   </div>
 
   <div class="panel" role="tabpanel" id="refurbishment" aria-labelledby="t-refurbishment" hidden>
-    <p class="skip">Short on time? <a href="#audit-ref-wrap">Take the one-minute audit instead</a></p>
-    <div class="wins"><button data-app="ref" data-to="find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 100 14 7 7 0 000-14zM16.5 16.5L21 21"/></svg><b>Finds you work</b><span>Buildings sold, let or approved, spotted before the job is out.</span></button><button data-app="ref" data-to="job"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 10a2 2 0 104 0 2 2 0 00-4 0M7 16c1-2 5-2 6 0M15 10h3M15 14h3"/></svg><b>Does the research</b><span>The owner, the architect and what they are planning.</span></button><button data-app="ref" data-to="follow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0114-5l2 2M20 4v5h-5M20 12a8 8 0 01-14 5l-2-2M4 20v-5h5"/></svg><b>Chases it for you</b><span>Emails written, calls lined up, and replies passed to you.</span></button><button data-app="ref" data-to="pipe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h4v14H4zM10 5h4v9h-4zM16 5h4v5h-4z"/></svg><b>Keeps jobs moving</b><span>Every survey and quote in one place, so none go cold.</span></button></div>
-    <div class="screen"><div class="bar"><span class="firm"><i>F</i>Fernhill Refurbishment</span><small>Sample data</small></div>
-      <div class="app" id="app-ref"><nav class="side" aria-label="Demo screens"></nav><div class="view"></div></div></div>
+    <div class="screen plan-app"><div class="bar"><span class="firm"><i>F</i>Fernhill Refurbishment</span><small>Sample rates</small></div>
+      <div class="pl"><div class="room"><div id="room"></div><p id="roomcap" class="mute"></p></div>
+        <div class="set" id="set"></div></div>
+      <div class="res" id="res"></div></div>
     <div class="aud" id="audit-ref-wrap"><div><h3>Where are you losing jobs?</h3><p>It might be finding them, or it might be what happens after the survey. Seven quick questions, about a minute, no email needed.</p></div><div class="screen"><div class="audit" id="audit-ref"></div></div></div>
-    <div class="ask"><p>Yours would be built around the buildings you like working on, how far you'll travel and the size of job you want.</p><a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Get one built for your company</a></div>
+    <div class="ask"><p>Yours would use your own rates, your own trades and the way you like to write to clients.</p><a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Get one built for your company</a></div>
   </div>
 
   <div class="panel" role="tabpanel" id="everyone-else" aria-labelledby="t-everyone-else" hidden>
@@ -298,11 +302,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <script>
 {
 const $=i=>document.getElementById(i), ids=['subcontractors','refurbishment','everyone-else'];
-const heads={work:[$('dh').textContent,$('ds').textContent],any:['Find out where your time and money are going.','Seven quick questions, then I\'ll show you what I\'d look at first and why.']};
-const show=id=>{const hd=heads[id==='everyone-else'?'any':'work'];$('dh').textContent=hd[0];$('ds').textContent=hd[1];ids.forEach(i=>{$(i).hidden=i!==id;const t=$('t-'+i);t.setAttribute('aria-selected',i===id);t.tabIndex=i===id?0:-1});document.querySelectorAll('.door').forEach(d=>d.classList.toggle('on',d.dataset.go===id))};
-document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();show(b.dataset.go);try{history.replaceState(null,'','#'+b.dataset.go)}catch{}if(b.classList.contains('door'))$('demos').scrollIntoView()}));
+const heads={work:[$('dh').textContent,$('ds').textContent],ref:['From site visit to proposal, the same day.','Tick what the building needs. It works out the budget, plans the weeks, tells you which trades to book and writes to the client for you.'],any:['Find out where your time and money are going.','Seven quick questions, then I\'ll show you what I\'d look at first and why.']};
+const show=id=>{const hd=heads[{'everyone-else':'any',refurbishment:'ref'}[id]||'work'];$('dh').textContent=hd[0];$('ds').textContent=hd[1];ids.forEach(i=>{$(i).hidden=i!==id;const t=$('t-'+i);t.setAttribute('aria-selected',i===id);t.tabIndex=i===id?0:-1});document.querySelectorAll('.door').forEach(d=>d.classList.toggle('on',d.dataset.go===id))};
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();show(b.dataset.go);try{history.replaceState(null,'','#'+b.dataset.go)}catch{}if(b.classList.contains('door'))$(b.dataset.go).querySelector('.screen').scrollIntoView()}));
 document.querySelector('.tabs').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;const n=ids[(ids.findIndex(i=>!$(i).hidden)+d+3)%3];show(n);$('t-'+n).focus()});
-const fromHash=()=>{const h=location.hash.slice(1);if(ids.includes(h)){show(h);$(h).scrollIntoView({behavior:'instant'})}};
+const fromHash=()=>{const h=location.hash.slice(1);if(ids.includes(h)){show(h);$(h).querySelector('.screen').scrollIntoView({behavior:'instant'})}};
 addEventListener('hashchange',fromHash);
 
 /* subcontractor demo: every company, person, number and address below is invented */
@@ -362,64 +366,13 @@ const subSay=(j,i)=>{const f=j.p[0][0].replace('Dr ','').split(' ')[0],sign='\n\
 const rates={flat:['New-build flats','flats','flat',4,80,[['Consumer unit and supply to each flat',310],['LED lighting and switches',520],['Sockets and small power',780],['Cooker, heating and extract supplies',430],['TV and data points',260],['Smoke and heat alarms',190],['Testing and certificates',140]]],
  fit:['Office or unit fit-out','m²','m²',100,3000,[['Cable tray and trunking',8],['LED lighting and controls',24],['Emergency lighting',6],['Sockets and floor boxes',17],['Data containment',7],['Fire alarm changes',6],['Testing and certificates',1.5]]],
  wire:['Commercial rewire','m²','m²',100,2000,[['Safe removal of old wiring',9],['New distribution boards',14],['LED lighting and controls',22],['Sockets and small power',20],['Emergency lighting',7],['Testing and certificates',2]]]};
-const ico={pipe:'M4 5h4v14H4zM10 5h4v9h-4zM16 5h4v5h-4z',week:'M3 11l9-7 9 7M5 10v10h14V10',find:'M11 4a7 7 0 100 14 7 7 0 000-14zM16.5 16.5L21 21',follow:'M9 6h12M9 12h12M9 18h12M3 6l1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2',quote:'M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7'};
-
-const refJobs=[
- {n:'The Lantern Hotel',w:'Margate',mi:17,t:'36-bedroom hotel refurb',tags:[['Plans approved last week'],['No contractor yet','good']],
-  sc:[29,25,16,15,9],why:['Approved last week and nobody has been appointed','Full strip-out and refit, which is your main work','17 miles, inside your usual area','Owner and architect both found, with direct details','Similar in size to your last two hotels'],
-  p:[['Olivia Marsh','Owner'],['Edward Tull','Architect, Tull and Hart']],ph:'01632 960 151',em:'olivia@lanternhotel.example',co:'The Lantern Hotel',
-  tip:'She wants to reopen for the summer season. Ask which rooms could be done first, so part of the hotel can stay open.',
-  f:[['Client','The Lantern Hotel'],['Architect','Tull and Hart'],['Size','36 bedrooms and reception'],['Job value','£580k to £660k']],
-  sum:'New owners are bringing a tired seafront hotel back to life, with new bathrooms, a new reception and full redecoration.',
-  tl:[['7 months ago','Hotel sold'],['3 months ago','Plans submitted'],['Last week','Approved'],['Next 4 to 6 weeks','Owner choosing a contractor',1]],st:0},
- {n:'Dover Road offices',w:'Canterbury',mi:2,t:'Two-floor office refit',tags:[['New lease signed'],['Moving in within 5 months','warm']],
-  sc:[28,24,20,12,8],why:['Lease signed this month, before any builder is involved','Office refits are your most common job','2 miles from your office','Operations manager found, direct line still to confirm','A comfortable size for one site manager'],
-  p:[['Ben Alder','Operations manager']],ph:'01632 960 136',em:'ben.alder@brightwaterlegal.example',co:'Brightwater Legal',
-  tip:'They are moving 40 staff and cannot overlap leases for long. Lead with how quickly you can start.',
-  f:[['Client','Brightwater Legal'],['Architect','None named'],['Size','780 m² over 2 floors'],['Job value','£190k to £230k']],
-  sum:'A growing law firm has taken two empty floors. They need meeting rooms, a reception and a kitchen.',
-  tl:[['4 months ago','Floors advertised to let'],['This month','Lease signed'],['Now','Deciding on layout'],['In 5 months','Staff move in',1]],st:1},
- {n:'St Mary\'s Surgery',w:'Faversham',mi:9,t:'Reception and 4 rooms',tags:[['Funding confirmed'],['Asking for prices','warm']],
-  sc:[22,22,18,14,9],why:['Funding is confirmed, so others may hear soon','Clinic work, which you have done twice','9 miles from your office','Practice manager found, with an email','Good size, and it can be done in stages'],
-  p:[['Karen Holt','Practice manager'],['Dr Amir Shah','Partner']],ph:'01632 960 172',em:'karen.holt@stmarys-surgery.example',co:'St Mary\'s Surgery',
-  tip:'They have to stay open. Explain how you would keep dust and noise away from patients.',
-  f:[['Client','St Mary\'s Surgery'],['Architect','Local surveyor'],['Size','310 m²'],['Job value','£88k to £102k']],
-  sum:'A busy surgery wants a bigger reception and four updated consulting rooms, without closing.',
-  tl:[['5 months ago','Applied for funding'],['2 weeks ago','Funding confirmed'],['Now','Collecting prices'],['In about 3 months','Work starts',1]],st:2,flag:'Replied'},
- {n:'Quayside Café',w:'Whitstable',mi:7,t:'Full café refit',tags:[['New owner'],['No contractor yet','good']],
-  sc:[26,19,19,13,6],why:['The business changed hands three weeks ago','Hospitality, though smaller than usual','7 miles from your office','Owner found, with a mobile number','Small, but quick and very visible'],
-  p:[['Tasha Reid','New owner']],ph:'07700 900 164',em:'tasha@quaysidecafe.example',co:'Quayside Café',
-  tip:'First-time owner. Offer to walk round with her and talk through what is realistic for the money.',
-  f:[['Client','Tasha Reid'],['Architect','None'],['Size','120 m²'],['Job value','£60k to £75k']],
-  sum:'A harbour café with a new owner who wants a new counter, kitchen and seating before Easter.',
-  tl:[['3 weeks ago','Business sold'],['Last week','New licence applied for'],['Now','Planning the layout'],['Before Easter','Hopes to reopen',1]]},
- {n:'Old Bank House',w:'Ashford',mi:15,t:'Bank to shared offices',tags:[['Building sold last month'],['Early days','grey']],
-  sc:[20,20,16,10,9],why:['Sold recently, but plans are not in yet','Listed building, so slower work','15 miles from your office','Buyer found, contact still being checked','Good size once plans are agreed'],
-  p:[['Marcus Penrose','Director']],ph:'01632 960 119',em:'info@penroseproperty.example',co:'Penrose Property',
-  tip:'Too early to price. Offer a free walk round to help them work out a budget.',
-  f:[['Client','Penrose Property'],['Architect','Not appointed yet'],['Size','640 m², listed'],['Job value','£300k to £380k']],
-  sum:'A former bank bought by a local investor, who has turned two similar buildings into shared offices.',
-  tl:[['Last year','Bank branch closed'],['Last month','Building sold'],['Now','Early ideas'],['Next 3 to 6 months','Plans submitted',1]]}];
-const refSay=(j,i)=>{const f=j.p[0][0].replace('Dr ','').split(' ')[0],sign='\n\nThanks,\nMia\nFernhill Refurbishment, Canterbury';return [
- ['Your plans for '+j.n,`Hi ${f},\n\nI saw the news about ${j.n} and wanted to say hello while you're still planning.\n\nWe're a refurbishment company based in Canterbury, about ${j.mi} miles away. We run the whole job, from first survey to handover, so you only deal with one team.\n\nWould a free walk round be useful? I can give you a feel for cost and timing before you commit to anything.${sign}`],
- ['Call script',`"Hi ${f}, it's Mia from Fernhill Refurbishment in Canterbury. I sent you a quick email about ${j.n}."\n\n"How are the plans coming along? Have you spoken to any contractors yet?"\n\nIf yes: ask what matters most to them, and when they're deciding.\nIf not yet: offer the free walk round, and suggest two days.\n\nIf it goes to voicemail: leave your name and the building, and say you'll email.`],
- ['A similar job to '+j.n,`Hi ${f},\n\nI've attached before and after photos of a similar job we finished recently, with what went well and how long it took.\n\nHappy to put you in touch with the client if you'd like to hear it from them.${sign}`],
- ['Call script',`"Hi ${f}, Mia at Fernhill. Did the photos I sent for ${j.n} give you any ideas?"\n\n"Is there a date you need to be finished by?"\n\nAim to leave the call with a day booked for the survey.`],
- ['Last one from me: '+j.n,`Hi ${f},\n\nI don't want to fill up your inbox, so this is my last note about ${j.n}.\n\nThe offer of a free walk round stands whenever you're ready, even if it's months away.${sign}`]][i]};
-const cols=['New enquiry','Survey booked','Quote sent','Won'];
-const deals=[['Castle View Hotel','24 bedrooms',480000,2],['Priory Court','Office, one floor',165000,1],['Elm Lodge Clinic','Reception and 3 rooms',92000,2],['Harbour Kitchen','Restaurant refit',74000,0]];
-const days=[['Monday','Four live jobs, all in one place.','The Castle View quote has been out for six days, so a follow-up is ready for you to approve.',null],
- ['Tuesday','Harbour Kitchen gets a survey date.','They enquired last night, were sent three times to choose from and picked Thursday.',[3,1]],
- ['Wednesday','The Priory Court quote goes out.','Your survey notes became a draft. You checked it, changed two lines and approved it.',[1,2]],
- ['Thursday','Elm Lodge replies to the follow-up.','They asked if you could work around patients. It came straight to you, and you said yes.',null],
- ['Friday','Elm Lodge is won.','They signed. The job is in your calendar, and a review request is lined up for when you finish.',[2,3]],
- ['Next Monday','Castle View is won.','The follow-up got them talking again. That quote could easily have been forgotten.',[0,3]]];
+const ico={week:'M3 11l9-7 9 7M5 10v10h14V10',find:'M11 4a7 7 0 100 14 7 7 0 000-14zM16.5 16.5L21 21',follow:'M9 6h12M9 12h12M9 18h12M3 6l1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2',quote:'M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7'};
 
 const makeApp=(id,cfg)=>{
 const root=$(id),S=root.querySelector('.side'),V=root.querySelector('.view'),q=x=>root.querySelector(x),jobs=cfg.jobs,say=cfg.say,screens=cfg.screens;
 let scr='week',open=null,from='week',pick=0,sort='fit',qj=0,qt='fit',qn=1250;const out=[{n:'Kingsgate Dental',a:null,d:2}];
-const stat=j=>j.flag||(j.st>0?'Contacted':'Not contacted'), tone={Replied:'good','Survey booked':'warm','Quote sent':'warm','Not contacted':'grey',Contacted:''};
-const act=j=>j.flag==='Replied'?'Call back and arrange a site visit':j.flag==='Survey booked'?'Visit the site, then send the quote':j.flag==='Quote sent'?'Chase the quote if there is no reply by day 7':j.st>=5?'Plan finished, parked for now':`${plan[j.st][1]==='Call'?'Call':'Send an email to'} ${j.p[0][0]}`;
+const stat=j=>j.flag||(j.st>0?'Contacted':'Not contacted'), tone={Replied:'good','Quote sent':'warm','Not contacted':'grey',Contacted:''};
+const act=j=>j.flag==='Replied'?'Call back and arrange a site visit':j.flag==='Quote sent'?'Chase the quote if there is no reply by day 7':j.st>=5?'Plan finished, parked for now':`${plan[j.st][1]==='Call'?'Call':'Send an email to'} ${j.p[0][0]}`;
 const tags=j=>`<span class="tags">${j.tags.map(t=>`<span class="tag ${t[1]||''}">${t[0]}</span>`).join('')}</span>`;
 const card=j=>`<button class="jobc" data-open="${jobs.indexOf(j)}"><span class="ring" style="--v:${score(j)}">${score(j)}</span><span><strong>${j.n}</strong><span class="mute">${j.w}, ${j.mi} miles. ${j.t}</span>${tags(j)}</span><span class="val"><small>${cfg.val} </small>${j.f[3][1]}</span></button>`;
 const quoteCalc=()=>{const t=rates[qt],l=t[5].map(x=>[x[0],x[1],x[1]*qn]),sub=l.reduce((a,x)=>a+x[2],0);return{t,l,pre:sub*.07,total:sub*1.07}};
@@ -445,15 +398,15 @@ const views={
    <div class="bx"><h4>Who to contact</h4>${j.p.map(p=>`<div class="who"><b>${p[0]}</b><span class="mute">${p[1]}${p[1].startsWith('Architect')||p[0]===j.co?'':', '+j.co}</span></div>`).join('')}<div class="reach"><div><b>${j.ph}</b><span class="mute">Phone</span></div><div><b>${j.em}</b><span class="mute">Email</span></div></div><p class="tip"><b>Before you call:</b> ${j.tip}</p></div>
    <div class="bx"><h4>Your 12-day plan</h4><div class="stepsb">${plan.map((p,i)=>`<button data-step="${i}" class="${i<k?'past':''}" aria-pressed="${i===pick}"><b>${p[0]}</b>${i<k?'Done':p[1]}</button>`).join('')}</div>
     <div class="mail">${call?`<dl><div><dt>Ring: </dt><dd>${j.ph}</dd></div><div><dt>Ask for: </dt><dd>${j.p[0][0]}</dd></div></dl>`:`<dl><div><dt>To: </dt><dd>${j.em}</dd></div><div><dt>Subject: </dt><dd>${x[0]}</dd></div></dl>`}${x[1]}</div>
-    <div class="acts">${j.st==null?'<button class="do" data-add>Add to follow-ups</button>':cur?`<button class="do" data-done>${call?'Mark call as done':'Send email'}</button>`:''}<span class="mute" aria-live="polite">${j.flag==='Survey booked'?'Survey booked, so the plan has stopped.':j.flag?'They have replied, so the plan has stopped.':pick<k?'This step is done.':j.st==null?'Nothing goes out until you say so.':cur?'Demo only, nothing really gets sent.':'Comes up when the earlier steps are done.'}</span></div></div>
+    <div class="acts">${j.st==null?'<button class="do" data-add>Add to follow-ups</button>':cur?`<button class="do" data-done>${call?'Mark call as done':'Send email'}</button>`:''}<span class="mute" aria-live="polite">${j.flag?'They have replied, so the plan has stopped.':pick<k?'This step is done.':j.st==null?'Nothing goes out until you say so.':cur?'Demo only, nothing really gets sent.':'Comes up when the earlier steps are done.'}</span></div></div>
   </div><div>
    <div class="bx"><h4>Why it scored ${score(j)} out of 100</h4><div class="why">${factors.map((f,i)=>`<div><p><span>${f[0]}</span><span>${j.sc[i]} / ${f[1]}</span></p><i style="--w:${j.sc[i]/f[1]*100}%"></i><span class="mute">${j.why[i]}</span></div>`).join('')}</div></div>
    <div class="bx"><h4>At a glance</h4><dl class="facts">${j.f.map(f=>`<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join('')}</dl><p style="margin-top:14px">${j.sum}</p></div>
    <div class="bx"><h4>Project timeline</h4><ol class="time">${j.tl.map(t=>`<li class="${t[2]?'soon':''}"><b>${t[0]}</b><span class="mute">${t[1]}</span></li>`).join('')}</ol></div>
-   ${cfg.quote?`<button class="do" data-quote="${open}" style="width:100%;min-height:50px">Draft a quote for this job</button>`:`<button class="do" data-survey style="width:100%;min-height:50px" ${j.flag?'disabled':''}>${j.flag?stat(j):'Mark site survey as booked'}</button>`}
+   <button class="do" data-quote="${open}" style="width:100%;min-height:50px">Draft a quote for this job</button>
   </div></div>`},
  follow:()=>{const L=jobs.filter(j=>j.st!=null),c=n=>L.filter(j=>stat(j)===n).length;return `<h3>Follow-ups</h3><p class="lede">Every lead, and exactly what to do next. When someone replies, their plan stops and it comes to you.</p>
-  <div class="pipe">${['Not contacted','Contacted','Replied',cfg.quote?'Quote sent':'Survey booked'].map(n=>`<div><b>${c(n)}</b>${n}</div>`).join('')}<div><b>2</b>Won this year</div></div>
+  <div class="pipe">${['Not contacted','Contacted','Replied','Quote sent'].map(n=>`<div><b>${c(n)}</b>${n}</div>`).join('')}<div><b>2</b>Won this year</div></div>
   ${L.map(j=>`<div class="fol"><div><strong>${j.n}</strong><span class="tag ${tone[stat(j)]}">${stat(j)}</span><br><span class="mute">${j.p[0][0]}, ${j.co}<br>${j.ph}</span><br><b>Next:</b> ${act(j)}</div><div class="acts"><button class="do ${j.flag==='Replied'||!j.flag&&j.st<5?'':'alt'}" data-open="${jobs.indexOf(j)}" aria-label="Open ${j.n}">${!j.flag&&j.st<5?(plan[j.st][1]==='Call'?'See call script':'See email'):'Open'}</button></div></div>`).join('')}`},
  quote:()=>{const t=rates[qt],o=out.find(x=>x.n===jobs[qj].n&&x.a!=null);return `<h3>Quotes</h3><p class="lede">Drafted from your own rates. You check it, change it and approve it.</p>
   <div class="qgrid"><div class="bx"><label for="qj">Who's it for?</label><select id="qj">${jobs.map((j,i)=>`<option value="${i}" ${i===qj?'selected':''}>${j.n}</option>`).join('')}</select>
@@ -462,12 +415,7 @@ const views={
   <p class="mute" style="margin-top:12px">Total before VAT</p><p class="tot" id="qtot">${gbp(quoteCalc().total)}</p>
   <ul class="chk"><li>Every line and total added up again</li><li>Prices match your saved rates</li><li>Customer, dates and terms filled in</li></ul>
   <button class="do" id="send" style="width:100%" ${o?'disabled':''}>${o?'Approved':'Approve and send'}</button></div>
-  <div><div class="bx doc" id="doc">${docHtml()}</div><div class="bx" aria-live="polite"><h4>Quotes out</h4>${out.map(q=>`<div class="todo"><span><b>${q.n}${q.a!=null?', '+gbp(q.a):''}</b><span class="mute">${q.a!=null?'Sent just now in this demo. Chased on day 2, 7 and 14 until they reply.':'Sent 4 days ago. Day 2 chaser done, next one on day 7.'}</span></span></div>`).join('')}</div></div></div>`},
- pipe:()=>{const at=deals.map(d=>d[3]);for(let i=1;i<=day;i++)if(days[i][3])at[days[i][3][0]]=days[i][3][1];const mv=days[day][3]?.[0],end=day===days.length-1;
-  return `<h3>Pipeline</h3><p class="lede">Every live job in one place. Press "Next day" to watch a week go by.</p><div class="ctrl"><strong>${days[day][0]}</strong><button class="do alt" data-week="0">Start again</button><button class="do" data-week="1" ${end?'disabled':''}>${end?"That's the week":'Next day'}</button></div>
-  <div class="board">${cols.map((c,i)=>{const l=deals.map((d,k)=>[d,k]).filter(x=>at[x[1]]===i);return `<div class="col ${i===3?'won':''}"><h4>${c}</h4><small>${l.length?gbp(l.reduce((t,x)=>t+x[0][2],0)):'Nothing here'}</small>${l.map(x=>`<div class="cardj ${x[1]===mv?'moved':''}"><b>${x[0][0]}</b>${x[0][1]}<br><em>${gbp(x[0][2])}</em></div>`).join('')}</div>`}).join('')}</div>
-  <div class="said" aria-live="polite"><b>${days[day][1]}</b>${days[day][2]}</div>`}};
-let day=0;
+  <div><div class="bx doc" id="doc">${docHtml()}</div><div class="bx" aria-live="polite"><h4>Quotes out</h4>${out.map(q=>`<div class="todo"><span><b>${q.n}${q.a!=null?', '+gbp(q.a):''}</b><span class="mute">${q.a!=null?'Sent just now in this demo. Chased on day 2, 7 and 14 until they reply.':'Sent 4 days ago. Day 2 chaser done, next one on day 7.'}</span></span></div>`).join('')}</div></div></div>`}};
 const setQ=i=>{qj=i;[qt,qn]=jobs[i].q};
 const draw=(f,up)=>{S.innerHTML='<div>'+Object.entries(screens).map(([k,t])=>`<button data-s="${k}" aria-current="${k===(scr==='job'?from:scr)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ico[k]}"/></svg>${t}${k==='find'?`<em>${jobs.length}</em>`:''}</button>`).join('')+'</div>';V.innerHTML=views[scr]();
  if(f)q(f)?.focus({preventScroll:true});if(up&&V.getBoundingClientRect().top<72)V.scrollIntoView({behavior:'instant'})};
@@ -478,8 +426,6 @@ V.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;c
  else if(d.step!=null){pick=+d.step;draw(`[data-step="${pick}"]`)}
  else if('add' in d){j.st=0;pick=0;draw('[data-done]')}
  else if('done' in d){j.st++;pick=Math.min(j.st,4);draw(`[data-step="${pick}"]`)}
- else if(d.week){day=+d.week?day+1:0;draw(day<days.length-1?'[data-week="1"]':'[data-week="0"]')}
- else if('survey' in d){j.st??=0;j.flag='Survey booked';draw()}
  else if(d.sort){sort=d.sort;draw(`[data-sort=${sort}]`)}
  else if(d.quote){setQ(+d.quote);scr='quote';from='quote';draw('#qj',1)}
  else if(d.type){if(d.type!==qt){qt=d.type;qn=qt==='flat'?20:500}draw(`[data-type=${qt}]`)}
@@ -492,11 +438,58 @@ draw();return{to}};
 const apps={
  sub:makeApp('app-sub',{jobs:subJobs,say:subSay,me:'Chris',val:'Your share',quote:1,read:'1,874',worth:'£453k',lede:'Planning, tenders and contractor news across Kent, checked overnight.',screens:{week:'This week',find:'Find work',follow:'Follow-ups',quote:'Quotes'},
   todo:[[0,'Contact Priya about Harbour Street','Contractor appointed this week, prices wanted soon'],[3,'Ring Ruth back about St Anne\'s School','She replied yesterday and offered a site visit'],[1,'Call Tom about Orchard Mill','Day 3 of your follow-up plan'],[2,'Look at Stour Trade Park','New overnight, scored 87 out of 100']],
-  night:[['02:00','Search started across planning, tenders and news'],['02:07','Read 1,874 new records'],['02:09','Threw out 1,868 that were too small, too far or the wrong trade'],['02:12','Found who to speak to on each job, with a number and email'],['02:14','Scored Harbour Street 96 out of 100 and flagged it for you'],['07:00','Summary sent to your phone']]}),
- ref:makeApp('app-ref',{jobs:refJobs,say:refSay,me:'Mia',val:'Job value',read:'1,206',worth:'£1.2m',lede:'Property sales, new leases and planning across Kent, checked overnight.',screens:{week:'This week',find:'Find work',follow:'Follow-ups',pipe:'Pipeline'},
-  todo:[[0,'Contact Olivia about The Lantern Hotel','Plans approved last week, no contractor yet'],[2,'Ring Karen back about St Mary\'s Surgery','She replied yesterday and asked for a survey'],[1,'Call Ben about Dover Road','Day 3 of your follow-up plan'],[3,'Look at Quayside Café','New overnight, scored 83 out of 100']],
-  night:[['02:00','Search started across sales, leases and planning'],['02:05','Read 1,206 new records'],['02:07','Threw out 1,201 that were too small, too far or the wrong kind of work'],['02:10','Found the owner or manager for each building'],['02:12','Scored The Lantern Hotel 94 out of 100 and flagged it for you'],['07:00','Summary sent to your phone']]})};
+  night:[['02:00','Search started across planning, tenders and news'],['02:07','Read 1,874 new records'],['02:09','Threw out 1,868 that were too small, too far or the wrong trade'],['02:12','Found who to speak to on each job, with a number and email'],['02:14','Scored Harbour Street 96 out of 100 and flagged it for you'],['07:00','Summary sent to your phone']]})};
 document.querySelectorAll('.wins button').forEach(b=>b.addEventListener('click',()=>{apps[b.dataset.app].to(b.dataset.to);b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));b.closest('.panel').querySelector('.screen').scrollIntoView({block:'start'})}));
+
+/* refurbishment planner: rates, clients and weeks are sample values */
+const PC={p:['#BBA8FF','#8F70F7','#6845DB'],d:['#8468EE','#5B3CC9','#40289B'],w:['#FFFFFF','#EAE5FB','#D3C9F3'],k:['#FFA9C8','#F2679B','#CF3F78'],n:['#4A4080','#2A2350','#1D1839'],g:['#E9E7EF','#D5D2DF','#BFBBCD']};
+const P=(x,y,z=0)=>[360+(x-y)*.866,232+(x+y)*.5-z].map(v=>v.toFixed(1)).join();
+const poly=(a,f,e='')=>`<polygon points="${a.map(q=>P(...q)).join(' ')}" fill="${f}" stroke="${f}" stroke-width="1.2" stroke-linejoin="round" ${e}/>`;
+const bx=(x,y,z,a,b,c,k)=>{const[t,l,r]=PC[k];return poly([[x,y+b,z],[x+a,y+b,z],[x+a,y+b,z+c],[x,y+b,z+c]],l)+poly([[x+a,y,z],[x+a,y+b,z],[x+a,y+b,z+c],[x+a,y,z+c]],r)+poly([[x,y,z+c],[x+a,y,z+c],[x+a,y+b,z+c],[x,y+b,z+c]],t)};
+const kinds={office:['Office',1,'Dover Road offices','Ben','desks and meeting table'],hotel:['Hotel',1.25,'The Lantern Hotel','Olivia','beds and reception desk'],clinic:['Clinic',1.15,'St Mary\'s Surgery','Karen','treatment couches and front desk']};
+const levels={simple:['Simple',.8],good:['Good',1],high:['High end',1.35]};
+/* key: label, rate per m2, trade, weeks at 0 m2, extra weeks per 1000 m2, share of the previous task it overlaps */
+const works={strip:['Strip-out',45,'Strip-out crew',1,1.5,0],walls:['New walls and doors',110,'Dryliners',1.5,2.5,0],heat:['Heating and cooling',130,'Air con engineers',1.5,2.5,.6],elec:['Lighting and power',120,'Electricians',1.5,3,.7],plumb:['Kitchen and washrooms',85,'Plumbers and kitchen fitters',1.5,1.5,.6],decor:['Decorating',40,'Decorators',1,2,.2],floor:['Flooring',60,'Floor layers',1,1.2,.3],join:['Fitted furniture',95,'Joiners',1,1.5,.4]};
+const pl={kind:'office',level:'good',area:600,on:new Set(['strip','walls','elec','decor']),tab:'weeks',sent:false,last:''};
+const roomSvg=()=>{const h=k=>pl.on.has(k),g=(k,x)=>h(k)?`<g class="${pl.last===k?'pop':''}">${x}</g>`:'',A=150,W=118;let o=`<ellipse cx="360" cy="268" rx="300" ry="140" fill="#6845DB" opacity=".10"/>`;
+ o+=bx(-A,-A,-14,2*A,2*A,14,'w');
+ const fl=h('floor')?['#CDBBFF','#BBA8FF']:['#DDDAE6','#D3D0DE'];for(let i=0;i<6;i++)for(let j=0;j<6;j++)o+=poly([[-A+i*50,-A+j*50],[-A+i*50+50,-A+j*50],[-A+i*50+50,-A+j*50+50],[-A+i*50,-A+j*50+50]],fl[(i+j)%2]);
+ const wl=h('decor')?['#EDE6FF','#D9CEFF']:['#CFCCD9','#BDB9CA'];
+ o+=bx(-A-10,-A-10,0,10,2*A+10,W,h('decor')?'w':'g')+bx(-A,-A-10,0,2*A,10,W,h('decor')?'w':'g');
+ o+=poly([[-A,-A,0],[-A,A,0],[-A,A,W],[-A,-A,W]],wl[0])+poly([[-A,-A,0],[A,-A,0],[A,-A,W],[-A,-A,W]],wl[1]);
+ for(const y of [-95,5,95])o+=poly([[-A+.5,y-28,42],[-A+.5,y+28,42],[-A+.5,y+28,96],[-A+.5,y-28,96]],'#8F70F7')+poly([[-A+.6,y-24,46],[-A+.6,y+24,46],[-A+.6,y+24,92],[-A+.6,y-24,92]],h('elec')?'#FFF0B8':'#DCEBFF');
+ if(!h('strip'))o+=bx(60,70,0,44,30,18,'g')+bx(68,76,18,26,20,14,'g')+bx(-20,104,0,60,14,8,'g');
+ o+=g('heat',bx(-A+4,-A+4,W-24,18,2*A-12,16,'g')+[-90,0,90].map(y=>poly([[-A+22.5,y-16,W-20],[-A+22.5,y+16,W-20],[-A+22.5,y+16,W-11],[-A+22.5,y-16,W-11]],'#6845DB')).join(''));
+ o+=g('plumb',bx(20,-A+2,0,126,32,34,'w')+bx(20,-A+2,34,126,34,5,'d')+bx(52,-A+8,39,26,16,2,'n')+bx(116,-A+2,0,30,34,84,'p')+bx(24,-A+1,66,84,16,24,'p'));
+ o+=g('walls',(()=>{const x=-48,t=5;return bx(x,-A+2,0,t,96,88,'w')+poly([[x+t+.4,-A+16,20],[x+t+.4,-A+84,20],[x+t+.4,-A+84,78],[x+t+.4,-A+16,78]],'#B9D6FF','opacity=".75"')+bx(-A+2,-54,0,60,t,88,'w')+poly([[-A+10,-54+t+.4,0],[-A+44,-54+t+.4,0],[-A+44,-54+t+.4,72],[-A+10,-54+t+.4,72]],'#6845DB')+bx(-A+38,-48.4,34,3,1,8,'w')})());
+ const F={office:()=>[[-90,20],[-90,84],[14,20],[14,84]].map(([x,y])=>bx(x,y,0,6,32,24,'w')+bx(x+56,y,0,6,32,24,'w')+bx(x-2,y-2,24,66,36,5,'p')+bx(x+10,y+4,29,4,22,17,'n')+bx(x+40,y+8,29,14,10,2,'k')).join(''),
+  hotel:()=>[[-104,10],[-104,86]].map(([x,y])=>bx(x,y,0,8,48,44,'d')+bx(x+8,y,0,86,48,18,'w')+bx(x+36,y,18,58,48,4,'p')+bx(x+12,y+6,18,16,36,7,'w')).join('')+bx(40,30,0,28,96,36,'p')+bx(36,26,36,36,104,5,'w')+bx(48,60,41,10,10,14,'k'),
+  clinic:()=>[[-104,20],[-104,90]].map(([x,y])=>bx(x+8,y+6,0,70,22,14,'n')+bx(x,y,14,88,34,8,'p')+bx(x,y,22,18,34,8,'w')).join('')+bx(40,30,0,28,96,36,'k')+bx(36,26,36,36,104,5,'w')+bx(48,56,41,6,26,18,'n')};
+ if(h('elec'))for(const[x,y]of[[-60,50],[50,50]]){const[a,b]=P(x,y).split(',');o+=`<ellipse cx="${a}" cy="${b}" rx="66" ry="37" fill="#FFE27A" opacity=".3"/>`}
+ o+=g('join',F[pl.kind]());
+ o+=g('elec',[[-60,50],[50,50]].map(([x,y])=>`<line x1="${P(x,y,150).split(',')[0]}" y1="${P(x,y,176).split(',')[1]}" x2="${P(x,y,150).split(',')[0]}" y2="${P(x,y,120).split(',')[1]}" stroke="#2A2350" stroke-width="2"/>`+bx(x-13,y-13,108,26,26,12,'n')+poly([[x-13,y+13.5,105],[x+13,y+13.5,105],[x+13,y+13.5,109],[x-13,y+13.5,109]],'#FFE27A')+poly([[x+13.5,y-13,105],[x+13.5,y+13,105],[x+13.5,y+13,109],[x+13.5,y-13,109]],'#FFD34D')).join(''));
+ return `<svg viewBox="78 -52 564 474" role="img" aria-label="Room with ${[...pl.on].map(k=>works[k][0].toLowerCase()).join(', ')||'nothing chosen yet'}">${o}</svg>`};
+const sums=()=>{const K=kinds[pl.kind],L=levels[pl.level],ks=Object.keys(works).filter(k=>pl.on.has(k));let end=0,prev=0;
+ const rows=ks.map(k=>{const w=works[k],d=Math.max(1,Math.round((w[3]+w[4]*pl.area/1000)*2)/2),st=Math.max(0,Math.round((end-prev*w[5])*2)/2);prev=d;end=Math.max(end,st+d);return{k,n:w[0],t:w[2],st,d,c:w[1]*pl.area*K[1]*(k==='strip'?1:L[1])}});
+ const net=rows.reduce((a,x)=>a+x.c,0),man=net*.12;return{rows,man,total:net+man,weeks:Math.ceil(end)}};
+const near=n=>'£'+(Math.round(n/1000)*1000).toLocaleString('en-GB');
+const resHtml=()=>{const R=sums(),K=kinds[pl.kind];if(!R.rows.length)return '<p class="mute">Tick something above and the budget, weeks and proposal appear here.</p>';
+ const tabs={weeks:'Weeks',money:'Costs',letter:'Client proposal'};
+ const body={weeks:()=>`<div class="gan" style="--n:${R.weeks}">${R.rows.map(x=>`<div><span><b>${x.n}</b><span class="mute">${x.t}, ${Math.ceil(x.st+x.d)===Math.floor(x.st)+1?'week '+(Math.floor(x.st)+1):`weeks ${Math.floor(x.st)+1} to ${Math.ceil(x.st+x.d)}`}</span></span><span class="tr"><i style="--l:${x.st/R.weeks*100}%;--w:${x.d/R.weeks*100}%"></i></span></div>`).join('')}</div>`,
+  money:()=>`<div class="bx" style="margin:0"><table class="lines" style="margin:0"><tbody>${R.rows.map(x=>`<tr><td>${x.n}</td><td>${near(x.c)}</td></tr>`).join('')}<tr><td>Running the job, 12%</td><td>${near(R.man)}</td></tr><tr><td><b>Total before VAT</b></td><td><b>${near(R.total)}</b></td></tr></tbody></table></div>`,
+  letter:()=>`<div class="bx" style="margin:0"><div class="letter">Hi ${K[3]},\n\nThanks for showing me round ${K[2]} today. Here's what we talked about:\n\n<ul>${R.rows.map(x=>`<li>${x.k==='join'?`Fitted furniture, including ${K[4]}`:x.n}</li>`).join('')}</ul>\nFor ${pl.area.toLocaleString('en-GB')} m² at a ${levels[pl.level][0].toLowerCase()} finish, I'd expect it to cost between ${near(R.total*.92)} and ${near(R.total*1.08)} plus VAT, and take about ${R.weeks} weeks on site.\n\nIf that sounds right, the next step is a detailed survey so I can fix the price. Would one day next week suit you?\n\nThanks,\nMia\nFernhill Refurbishment</div><div class="acts"><button class="do" data-send ${pl.sent?'disabled':''}>${pl.sent?'Approved':'Approve and send'}</button><span class="mute">${pl.sent?'It gets chased on day 3, day 7 and day 14 until they reply. Demo only, nothing was sent.':'Nothing goes out until you have read it.'}</span></div></div>`};
+ return `<div class="key"><div><b>${near(R.total*.92)} to ${near(R.total*1.08)}</b>rough budget, before VAT</div><div><b>${R.weeks} weeks</b>on site</div><div><b>${R.rows.length}</b>${R.rows.length===1?'trade':'trades'} to book</div></div>
+ <div class="rtab" role="tablist" aria-label="Results">${Object.entries(tabs).map(([k,t])=>`<button role="tab" data-r="${k}" aria-selected="${k===pl.tab}">${t}</button>`).join('')}</div>${body[pl.tab]()}`};
+const drawSet=()=>{$('set').innerHTML=`<h4>What kind of building?</h4><div class="pickr">${Object.entries(kinds).map(([k,v])=>`<button data-kind="${k}" aria-pressed="${k===pl.kind}">${v[0]}</button>`).join('')}</div>
+ <h4>What does it need?</h4><div class="ticks">${Object.entries(works).map(([k,v])=>`<button data-w="${k}" aria-pressed="${pl.on.has(k)}"><i style="font-style:normal">${pl.on.has(k)?'✓':''}</i>${v[0]}</button>`).join('')}</div>
+ <h4><label for="area">How big? <span id="arean">${pl.area.toLocaleString('en-GB')} m²</span></label></h4><input type="range" id="area" min="100" max="1500" step="20" value="${pl.area}">
+ <h4 style="margin-top:8px">What finish?</h4><div class="pickr">${Object.entries(levels).map(([k,v])=>`<button data-l="${k}" aria-pressed="${k===pl.level}">${v[0]}</button>`).join('')}</div>`};
+const drawPlan=f=>{$('room').innerHTML=roomSvg();$('roomcap').textContent=pl.on.size===8?'Ready to hand over.':'Tick a job to see it go in.';drawSet();$('res').innerHTML=resHtml();if(f)document.querySelector(`#refurbishment ${f}`)?.focus({preventScroll:true})};
+$('set').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;pl.sent=false;pl.last='';if(d.kind){pl.kind=d.kind;pl.last='join'}if(d.l)pl.level=d.l;if(d.w){pl.on.has(d.w)?pl.on.delete(d.w):(pl.on.add(d.w),pl.last=d.w)}drawPlan(d.kind?`[data-kind=${d.kind}]`:d.l?`[data-l=${d.l}]`:`[data-w=${d.w}]`)});
+$('set').addEventListener('input',e=>{pl.area=+e.target.value;pl.sent=false;$('arean').textContent=pl.area.toLocaleString('en-GB')+' m²';$('res').innerHTML=resHtml()});
+const planTab=k=>{pl.tab=k;$('res').innerHTML=resHtml()};
+$('res').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.r){planTab(b.dataset.r);document.querySelector(`[data-r=${pl.tab}]`).focus({preventScroll:true})}else{pl.sent=true;planTab('letter')}});
+drawPlan();
 
 /* audit: each answer adds points to a service, with the reason shown in the result */
 const anySvc={leads:['Lead finding','leads'],voice:['24/7 call answering','voice'],crm:['An AI-powered CRM','crm'],past:['Reviews and past clients','reviews'],content:['A content system','content']};
@@ -518,15 +511,15 @@ const subQs=[
  ['After you send a price, what happens?',chase],
  ['How long does a quote usually take you?',[['Same day'],['A few evenings',{quote:3},'Quotes are eating your evenings, and the first price in often gets the conversation.'],['We\'re often late with them',{quote:3},'Late quotes can cost you jobs you\'d have been the right choice for.'],['We turn work down for lack of time',{quote:3},'You\'re turning work down because there\'s no time to price it.']]],
  ['What would make the biggest difference?',[['A steadier flow of work',{find:4},'You told me steady work matters most, so that\'s where I\'d start.'],['Bigger, better jobs',{find:3,research:1},'Bigger jobs are won early, before the list of prices is full.'],['Less time in the office',{quote:2,follow:2},'You want less office time, and this takes a good chunk of it away.'],['Fewer jobs going quiet',{follow:4},'You told me jobs go quiet on you, and steady follow-up is what fixes that.']]]];
-const refSvc={find:['A work finder','leads','find'],research:['Building and owner research','refurbishment','job'],follow:['Automatic follow-ups','crm','follow'],pipe:['One pipeline for every job','custom','pipe']};
+const refSvc={find:['A work finder','leads'],quote:['Site visit to proposal','refurbishment','letter'],follow:['Automatic follow-ups','crm'],pipe:['One pipeline for every job','custom']};
 const refQs=[
  ['What do you mostly refurbish?',[['Offices'],['Hotels, bars or restaurants'],['Shops or clinics'],['Homes or a mix']]],
  ['Where does most of your work come from?',[['Word of mouth',{find:2},'Word of mouth is great, but you can\'t turn it up when the diary looks empty.'],['A few architects or agents',{find:3},'You rely on a few people sending work your way, so if one stops, you feel it.'],['Our website or adverts',{find:1}],['We have plenty coming in']]],
- ['When do you usually hear about a job?',[['When they\'re already getting prices',{find:4},'You hear about jobs once other firms are pricing them, so it comes down to cost.'],['When someone here spots it',{research:3},'Someone is finding jobs by hand, which takes hours and stops when you\'re busy.'],['Before they\'ve spoken to anyone'],['It\'s pot luck',{find:3},'Hearing about jobs is down to luck, so good ones will be passing you by.']]],
- ['Do you know who makes the decision on a building?',[['Always'],['We have to dig around for it',{research:3},'Finding the owner takes digging, and that\'s time you could spend talking to them.'],['We deal with whoever calls',{research:2},'You deal with whoever calls, and that isn\'t always the person who signs.'],['We don\'t contact them first',{find:2},'You wait to be asked, so you only see the jobs people think to send you.']]],
+ ['When do you usually hear about a job?',[['When they\'re already getting prices',{find:4},'You hear about jobs once other firms are pricing them, so it comes down to cost.'],['When someone here spots it',{find:3},'Someone is finding jobs by hand, which takes hours and stops when you\'re busy.'],['Before they\'ve spoken to anyone'],['It\'s pot luck',{find:3},'Hearing about jobs is down to luck, so good ones will be passing you by.']]],
+ ['How long from a site visit to sending a quote?',[['Same day or next day'],['About a week',{quote:3},'A week is long enough for a keen client to ring someone else.'],['A couple of weeks',{quote:4},'Quotes are taking weeks, and clients are at their keenest the day you visit.'],['It depends how busy we are',{quote:3},'Quotes slow down when you get busy, which is when the next job needs lining up.']]],
  ['After you send a quote, what happens?',chase],
  ['Could you say where every live job stands right now?',[['Yes, it\'s all in one place'],['Roughly, it\'s in my head',{pipe:3},'Your live jobs are in your head, so things get missed when you\'re on site.'],['I\'d have to check a few places',{pipe:3},'Your jobs are spread over inboxes and spreadsheets, so nobody sees the full picture.'],['Someone else would know',{pipe:2},'Only one person knows where things stand, which hurts when they\'re off.']]],
- ['What would make the biggest difference?',[['A steadier flow of work',{find:4},'You told me steady work matters most, so that\'s where I\'d start.'],['Bigger, better jobs',{find:3,research:1},'Bigger jobs are won early, before other firms are in the room.'],['Winning more of what we quote',{follow:4},'You want to win more of what you quote, and steady follow-up is the quickest way there.'],['Less admin',{pipe:4},'You want less admin, and having every job in one place takes a lot of it away.']]]];
+ ['What would make the biggest difference?',[['A steadier flow of work',{find:4},'You told me steady work matters most, so that\'s where I\'d start.'],['Bigger, better jobs',{find:3},'Bigger jobs are won early, before other firms are in the room.'],['Winning more of what we quote',{follow:4},'You want to win more of what you quote, and steady follow-up is the quickest way there.'],['Less admin',{pipe:4},'You want less admin, and having every job in one place takes a lot of it away.']]]];
 const makeAudit=(id,svc,qs,see)=>{const root=$(id);
 let ans=[];
 const drawAudit=f=>{const n=ans.length,A=root;
@@ -539,7 +532,7 @@ const drawAudit=f=>{const n=ans.length,A=root;
 root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.see){see(b.dataset.see);return}if(b.dataset.a)ans.push(+b.dataset.a);else if('back' in b.dataset)ans.pop();else ans=[];drawAudit(1)});
 drawAudit()};
 const jump=(app,panel)=>k=>document.querySelector(`#${panel} [data-app=${app}][data-to=${k}]`).click();
-makeAudit('audit',anySvc,anyQs);makeAudit('audit-sub',subSvc,subQs,jump('sub','subcontractors'));makeAudit('audit-ref',refSvc,refQs,jump('ref','refurbishment'));
+makeAudit('audit',anySvc,anyQs);makeAudit('audit-sub',subSvc,subQs,jump('sub','subcontractors'));makeAudit('audit-ref',refSvc,refQs,k=>{planTab(k);$('refurbishment').querySelector('.screen').scrollIntoView()});
 fromHash();
 }
 </script>
