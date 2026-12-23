@@ -12,7 +12,7 @@
 @font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:light;--bg:#F5F2FE;--ink:#17132B;--body:#4A4463;--purple:#6A4CE0;--deep:#4E32BC;--mid:#8F70F7;--soft:#D9CEFF;--line:#DED6F6;--pink:#F2679B}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{--hd:72px;scroll-behavior:smooth;scroll-padding-top:calc(var(--hd) + 16px)}@media(max-width:1100px){html{--hd:122px}}
+html{--hd:72px;scroll-behavior:smooth;scroll-padding-top:calc(var(--hd) + 16px)}@media(max-width:1100px){html{--hd:64px}}
 body{background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
 h2{font-size:clamp(2rem,4.2vw,3rem)}
@@ -40,13 +40,13 @@ header{position:sticky;top:0;z-index:20;background:rgba(245,242,254,.97);backdro
 .logo img{width:42px}
 .links{display:flex;gap:4px;padding:5px;border-radius:17px;background:#fff;box-shadow:0 10px 30px -16px rgba(78,50,188,.5),inset 0 0 0 1px var(--line);font-size:16px;font-weight:600}.links a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 17px;border-radius:12px;white-space:nowrap;transition:background .2s,color .2s}.links a:hover:not([aria-current]){background:var(--soft)}.links [aria-current]{background:var(--purple);color:#fff}.links .sh{display:none}
 .nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;white-space:nowrap}
-@media(max-width:1100px){.nav{flex-wrap:wrap;height:auto;gap:8px 16px;padding-top:10px;padding-bottom:10px}.links{order:3;width:100%}.links a{flex:1 1 auto;min-height:42px;padding:0 10px}}
+@media(max-width:1100px){.nav{flex-wrap:wrap;height:auto;gap:8px 16px;padding-top:10px;padding-bottom:10px}header{top:-54px}.links{order:3;width:100%}.links a{flex:1 1 auto;min-height:42px;padding:0 10px}}
 @media(max-width:700px){.links{font-size:14px;gap:2px;padding:4px}.links a{padding:0 4px}.links .lg{display:none}.links .sh{display:inline}}
 @media(max-width:350px){.links{font-size:12.5px;gap:0}.links a{padding:0 1px}}
 /* one page at a time; with no script every page simply shows in order */
-html[data-view=home] [data-page]:not([data-page~=home]){display:none}html[data-view=demos] [data-page]:not([data-page~=demos]){display:none}html[data-view=how] [data-page]:not([data-page~=how]){display:none}html[data-view=services] [data-page]:not([data-page~=services]){display:none}html[data-view=questions] [data-page]:not([data-page~=questions]){display:none}
+html[data-view=home] [data-page]:not([data-page~=home]){display:none}html[data-view=how] [data-page]:not([data-page~=how]){display:none}html[data-view=services] [data-page]:not([data-page~=services]){display:none}html[data-view=questions] [data-page]:not([data-page~=questions]){display:none}
 .links~*{flex:none}html:not([data-view=home]) section[data-page]{padding-top:56px}
-.next{padding:0 0 72px!important}.next a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 32px;border-radius:24px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);transition:background .2s}.next a:hover{background:var(--soft)}.next small{display:block;font-size:15px;color:var(--body)}.next b{font:600 clamp(1.4rem,3vw,2rem)/1.2 "Space Grotesk",sans-serif;letter-spacing:-.02em}.next svg{flex:none;width:52px;height:52px;padding:14px;border-radius:16px;background:var(--purple);fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.next{padding:0 0 72px!important}#who~.next[data-page=home]{padding-top:64px!important}.next a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 32px;border-radius:24px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);transition:background .2s}.next a:hover{background:var(--soft)}.next small{display:block;font-size:15px;color:var(--body)}.next b{font:600 clamp(1.4rem,3vw,2rem)/1.2 "Space Grotesk",sans-serif;letter-spacing:-.02em}.next svg{flex:none;width:52px;height:52px;padding:14px;border-radius:16px;background:var(--purple);fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <header><div class="wrap nav">
   <a href="#top" class="logo"><img src="img/logo.png" alt="" width="250" height="150">Whetora</a>
@@ -95,6 +95,7 @@ html[data-view=home] [data-page]:not([data-page~=home]){display:none}html[data-v
 </style>
 <section id="who" data-page="home"><div class="wrap">
   <h2>Which one sounds like you?</h2>
+  <p class="sub">Pick one and an example opens just below.</p>
   <div class="doors">
     <a class="door" href="#subcontractors" data-go="subcontractors"><img src="img/subcontractors.svg" width="420" height="300" alt=""><h3>Subcontractors</h3><p>Find work early, know who to ring and never forget to follow up.</p><span>See it find you work</span></a>
     <a class="door" href="#refurbishment" data-go="refurbishment"><img src="img/refurbishment.svg" width="420" height="300" alt=""><h3>Refurbishment companies</h3><p>Fit the job to the client's budget, chase your trades for prices and get every extra approved.</p><span>Price a refurb</span></a>
@@ -121,11 +122,12 @@ html[data-view=home] [data-page]:not([data-page~=home]){display:none}html[data-v
 .tabs{display:flex;gap:8px;margin-top:32px}
 .tabs button{min-height:44px;padding:0 18px;border-radius:12px;font-weight:600;font-size:15px;background:#2A2350;color:#D9CEFF}
 .tabs button:hover:not([aria-selected=true]){background:#3B3266}#demos{scroll-margin-top:-18px}.tabs [aria-selected=true]{background:var(--soft);color:var(--ink)}
+.eg{display:flex;align-items:center;gap:10px 18px;margin-top:16px;padding:14px 20px;border-radius:16px;background:#2A2350;color:#DDD5F7;font-size:16px;line-height:1.45;scroll-margin-top:-2px;max-width:none!important}.eg b{flex:none;padding:5px 12px;border-radius:9px;background:var(--pink);color:var(--ink);font-size:15px;font-weight:600}.eg a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}@media(max-width:700px){.eg{flex-direction:column;align-items:flex-start;padding:14px 16px;font-size:15px}}
 .panel{margin-top:20px;scroll-margin-top:170px}.panel[hidden]{display:none}
 .panel>h3{font-size:clamp(1.6rem,2.8vw,2.1rem)}
 .panel>p{margin-top:12px;max-width:680px;color:#C5BDE4}
 .panel>.btn{margin-top:24px}
-.screen{margin-top:16px;scroll-margin-top:84px;box-shadow:0 0 0 1px rgba(217,206,255,.22),0 50px 120px -30px rgba(143,112,247,.6);background:#fff;color:var(--ink);border-radius:24px;overflow:hidden;font-size:15px;line-height:1.45}
+.screen{margin-top:16px;scroll-margin-top:84px;box-shadow:0 0 0 1px rgba(217,206,255,.22),0 50px 120px -30px rgba(143,112,247,.6);background:#fff;color:var(--ink);border-radius:24px;overflow:clip;font-size:15px;line-height:1.45}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 24px;font:600 18px "Space Grotesk",sans-serif;border-bottom:1px solid var(--line)}
 .bar small{font:500 14px Inter,sans-serif;color:var(--body);background:var(--bg);padding:5px 11px;border-radius:8px;white-space:nowrap}
 .screen h4{font:600 18px "Space Grotesk",sans-serif;margin-bottom:10px}
@@ -191,6 +193,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 @media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.side{border-right:0;border-bottom:1px solid var(--line);padding:10px}.side div{position:static;grid-template-columns:1fr 1fr}.side button{padding:0 10px;gap:8px;font-size:14px}.view{padding:20px 14px}.two{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:1fr 1fr;gap:8px}.fol{display:block}.fol .acts{margin-top:12px}}
 @media(max-width:560px){.bx{padding:16px}.jobc{padding:14px;gap:12px;align-items:flex-start}.jobc .val{text-align:left;margin-top:8px}.jobc .val small{display:inline}.jobc{flex-wrap:wrap}.jobc>span:nth-child(2){flex:1 1 60%}.jobc .val{flex:1 1 100%;margin:0 0 0 64px}.top{align-items:flex-start;gap:14px}.ring.big{width:64px;height:64px;font-size:22px}.view h3{font-size:24px}.stepsb button{font-size:13px;padding:6px 1px}.pipe{grid-template-columns:repeat(3,minmax(0,1fr))}.doc{padding:18px 14px}.lines .rt{display:none}.reach b,.mail dd{font-size:14px}.dh strong{font-size:17px}.dh{font-size:14px;gap:10px}.sum.fin2{font-size:18px}.inc{grid-template-columns:minmax(0,1fr)}}
 
+.more{display:none}@media(max-width:700px){.short{position:relative;max-height:860px}.short .more{display:flex;align-items:flex-end;justify-content:center;position:absolute;left:0;right:0;bottom:0;height:150px;padding-bottom:24px;background:linear-gradient(rgba(246,244,252,0),#F6F4FC 62%);color:var(--deep);font-weight:600;font-size:17px;text-decoration:underline;text-underline-offset:4px}}
 /* refurbishment planner */
 .pl{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
 .room{background:linear-gradient(#EFEAFD,#F8F6FF);padding:18px 22px;display:flex;flex-direction:column;justify-content:center;text-align:center}.room svg{width:100%;height:auto;display:block}
@@ -214,7 +217,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 .two2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px;align-items:start}.two2 .bx{margin:0}.two2 h4{margin-bottom:12px}.two2 .picks{margin:14px 0;gap:8px}.two2 .picks button{background:var(--bg);padding:12px 14px}.two2 .picks [aria-pressed=true]{background:var(--soft)}.two2 .picks strong{font-size:19px;margin:2px 0 0}
 .first{margin-top:16px}.first ul{list-style:none;display:grid;gap:8px;margin-top:10px}.first li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 14px;background:#fff;border-radius:12px;padding:11px 16px}.first li b{color:var(--deep)}
 .letter{white-space:pre-line;max-width:760px}.letter ul{white-space:normal;margin:0;padding-left:20px}
-@media(max-width:900px){.pl{grid-template-columns:minmax(0,1fr)}.set,.res{padding:20px 16px}.picks,.two2{grid-template-columns:minmax(0,1fr)}.two2 .picks{grid-template-columns:repeat(3,minmax(0,1fr))}.two2 .picks button{padding:10px 8px;font-size:14px}.two2 .picks strong{font-size:16px}}
+@media(max-width:900px){.pl{grid-template-columns:minmax(0,1fr)}.room{position:sticky;top:calc(var(--hd) + 4px);z-index:3;padding:8px 16px 10px;box-shadow:0 12px 20px -16px rgba(40,28,110,.6)}.room svg{width:auto;max-width:100%;height:min(34vh,250px);margin:0 auto}.set,.res{padding:20px 16px}.picks,.two2{grid-template-columns:minmax(0,1fr)}.two2 .picks{grid-template-columns:repeat(3,minmax(0,1fr))}.two2 .picks button{padding:10px 8px;font-size:14px}.two2 .picks strong{font-size:16px}}
 @media(max-width:560px){.key{grid-template-columns:1fr 1fr;gap:8px}.key div{padding:13px 14px;font-size:14px}.key div:first-child{grid-column:span 2}.ticks button{font-size:14px;padding:6px 9px;gap:8px;line-height:1.25}.pickr button{padding:0 4px;font-size:14px}.gan>div,.first li{grid-template-columns:minmax(0,1fr);gap:4px}.rtab button{padding:0 11px;font-size:14px}.picks button{padding:13px 16px}.rows>div{grid-template-columns:1fr 1fr;padding:14px}.rows>div>div:first-child,.rows .do,.rows .tag{grid-column:1/-1}}
 
 /* audit */
@@ -233,7 +236,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 .fin{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}.fin p{flex:1 1 300px;font-size:16px;color:var(--body)}
 @media(max-width:700px){.audit{padding:20px 16px 24px}.opts,.recs{grid-template-columns:minmax(0,1fr)}.opts button{min-height:56px}.fin .btn{width:100%}}
 </style>
-<section id="demos" data-page="demos"><div class="wrap">
+<section id="demos" data-page="home"><div class="wrap">
   <h2 id="dh">It finds you work while you're on site.</h2>
   <p class="sub" id="ds">Every night it looks for jobs, works out who to speak to and gets the follow-ups ready. You wake up to a list of people worth ringing.</p>
   <div class="tabs" role="tablist" aria-label="Choose a demo">
@@ -244,13 +247,15 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 
   <div class="panel" role="tabpanel" id="subcontractors" aria-labelledby="t-subcontractors">
     <div class="wins"><button data-app="sub" data-to="find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 100 14 7 7 0 000-14zM16.5 16.5L21 21"/></svg>Finds you work</button><button data-app="sub" data-to="job"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 10a2 2 0 104 0 2 2 0 00-4 0M7 16c1-2 5-2 6 0M15 10h3M15 14h3"/></svg>Does the research</button><button data-app="sub" data-to="follow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0114-5l2 2M20 4v5h-5M20 12a8 8 0 01-14 5l-2-2M4 20v-5h5"/></svg>Chases it for you</button><button data-app="sub" data-to="quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg>Gets the price ready</button><a class="skip" href="#audit-sub-wrap">Or take the 1-minute audit</a></div>
-    <div class="screen"><div class="bar"><span class="firm"><i>N</i>Northgate Electrical</span><small>Sample data</small></div>
-      <div class="app" id="app-sub"><nav class="side" aria-label="Demo screens"></nav><div class="view"></div></div></div>
+    <p class="eg"><b>Just one example</b><span>This is based on a demo I built for a subcontractor. Yours could find work, answer your calls, run your quotes or something else entirely. <a href="#services">See what else I build</a></span></p>
+    <div class="screen short" id="subscreen"><div class="bar"><span class="firm"><i>N</i>Northgate Electrical</span><small>Sample data</small></div>
+      <div class="app" id="app-sub"><nav class="side" aria-label="Demo screens"></nav><div class="view"></div></div><button class="more">Show the full demo</button></div>
     <div class="aud" id="audit-sub-wrap"><div><h3>Where are you losing work?</h3><p>You might be great at quoting and still be short of jobs, or the other way round. Seven quick questions, about a minute, no email needed.</p></div><div class="screen"><div class="audit" id="audit-sub"></div></div></div>
     <div class="ask"><p>This one is set up for an electrical firm. Yours would be built around your trade, your area and the size of job you want.</p><a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Get one built for your trade</a></div>
   </div>
 
   <div class="panel" role="tabpanel" id="refurbishment" aria-labelledby="t-refurbishment" hidden>
+    <p class="eg"><b>Just one example</b><span>This shows the kind of thing I can build for a refurbishment company. I can also find you projects, answer your calls and bring past clients back. <a href="#services">See what else I build</a></span></p>
     <div class="screen plan-app"><div class="bar"><span class="firm"><i>F</i>Fernhill Refurbishment</span><small>Sample rates</small></div>
       <div class="pl"><div class="room"><div id="room"></div><p id="roomcap" class="mute"></p></div>
         <div class="set" id="set"></div></div>
@@ -351,7 +356,6 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 </div></section>
 
 <section class="next" data-page="home"><div class="wrap"><a href="#how"><span><small>Next</small><b>How I get results</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
-<section class="next" data-page="demos"><div class="wrap"><a href="#how"><span><small>Next</small><b>How I get results</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
 <section class="next" data-page="how"><div class="wrap"><a href="#services"><span><small>Next</small><b>What I build</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
 <section class="next" data-page="services"><div class="wrap"><a href="#questions"><span><small>Next</small><b>Common questions</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
 <style>
@@ -381,10 +385,15 @@ const show=id=>{const hd=heads[{'everyone-else':'any',refurbishment:'ref'}[id]||
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();const tab=b.getAttribute('role')==='tab';try{history[tab?'replaceState':'pushState'](null,'','#'+b.dataset.go)}catch{}tab?show(b.dataset.go):route(b.dataset.go)}));
 document.querySelector('.tabs').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;const n=ids[(ids.findIndex(i=>!$(i).hidden)+d+3)%3];show(n);$('t-'+n).focus()});
 /* pages: the address after # picks the page, and the back button works */
-const titles={home:document.title,demos:'Demos | Whetora',how:'How I get results | Whetora',services:'What I build | Whetora',questions:'Common questions | Whetora'};
-const route=h=>{const t=h?$(h):null,pg=ids.includes(h)?'demos':t?.closest('[data-page]')?.dataset.page||'home';
- document.documentElement.dataset.view=pg;document.title=titles[pg];document.querySelectorAll('[data-tab]').forEach(a=>a.dataset.tab===pg?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- if(ids.includes(h)){show(h);$(h).querySelector('.screen').scrollIntoView({behavior:'instant'})}else if(t&&!['top',pg].includes(h))t.scrollIntoView({behavior:'instant'});else scrollTo({top:0,behavior:'instant'})};
+const titles={home:document.title,how:'How I get results | Whetora',services:'What I build | Whetora',questions:'Common questions | Whetora'};
+let ready=false;
+const land=id=>$(id).querySelector('.eg')||$(id).querySelector('.screen');
+/* the demos live on the home page, so light up their tab once you've scrolled to them */
+const mark=()=>{const v=document.documentElement.dataset.view,q=$('demos').getBoundingClientRect(),m=innerHeight*.45,on=v==='home'&&q.top<m&&q.bottom>m?'demos':v;document.querySelectorAll('[data-tab]').forEach(a=>{const w=a.dataset.tab===on;if(w!==a.hasAttribute('aria-current'))w?a.setAttribute('aria-current',v===on?'page':'true'):a.removeAttribute('aria-current')})};
+addEventListener('scroll',mark,{passive:true});
+const route=h=>{const t=h?$(h):null,pg=t?.closest('[data-page]')?.dataset.page||'home';
+ const same=document.documentElement.dataset.view===pg&&ready,b={behavior:same?'smooth':'instant'};ready=true;document.documentElement.dataset.view=pg;document.title=titles[pg];
+ if(ids.includes(h)){show(h);land(h).scrollIntoView(b)}else if(t&&!['top',pg].includes(h))t.scrollIntoView(b);else scrollTo({top:0,...b});mark()};
 const fromHash=()=>route(location.hash.slice(1));
 addEventListener('popstate',fromHash);
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.dataset.go||e.ctrlKey||e.metaKey||e.shiftKey)return;const h=a.getAttribute('href').slice(1);e.preventDefault();if(h==='audit-sub-wrap'){$(h).scrollIntoView();return}try{history.pushState(null,'','#'+h)}catch{}route(h)});
@@ -519,6 +528,8 @@ const apps={
  sub:makeApp('app-sub',{jobs:subJobs,say:subSay,me:'Chris',val:'Your share',quote:1,read:'1,874',worth:'£453k',lede:'Planning, tenders and contractor news across Kent, checked overnight.',screens:{week:'This week',find:'Find work',follow:'Follow-ups',quote:'Quotes'},
   todo:[[0,'Contact Priya about Harbour Street','Contractor appointed this week, prices wanted soon'],[3,'Ring Ruth back about St Anne\'s School','She replied yesterday and offered a site visit'],[1,'Call Tom about Orchard Mill','Day 3 of your follow-up plan'],[2,'Look at Stour Trade Park','New overnight, scored 87 out of 100']],
   night:[['02:00','Search started across planning, tenders and news'],['02:07','Read 1,874 new records'],['02:09','Threw out 1,868 that were too small, too far or the wrong trade'],['02:12','Found who to speak to on each job, with a number and email'],['02:14','Scored Harbour Street 96 out of 100 and flagged it for you'],['07:00','Summary sent to your phone']]})};
+/* phones start with a short view; touching the demo opens all of it */
+$('subcontractors').addEventListener('click',e=>{if(e.target.closest('.screen button,.wins button'))$('subscreen').classList.remove('short')},true);
 document.querySelectorAll('.wins button').forEach(b=>b.addEventListener('click',()=>{apps[b.dataset.app].to(b.dataset.to);b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));b.closest('.panel').querySelector('.screen').scrollIntoView({block:'start'})}));
 
 /* refurbishment planner: rates, clients and weeks are sample values */
@@ -646,7 +657,7 @@ const drawAudit=f=>{const n=ans.length,A=root;
   const top=Object.keys(pts).filter(k=>pts[k]>=2&&why[k]).sort((a,b)=>pts[b]-pts[a]).slice(0,2);
   A.innerHTML=(top.length?`<h4 tabindex="-1">Based on your answers, I'd start with ${top.length>1?'these two':'this'}.</h4><div class="recs">${top.map(k=>`<div class="rec"><img src="img/${svc[k][1]}.svg" width="400" height="280" alt=""><b>${svc[k][0]}</b><p>${why[k][1]}</p>${svc[k][2]?`<button class="do alt see" data-see="${svc[k][2]}">See it in the demo</button>`:''}</div>`).join('')}</div>`:`<h4 tabindex="-1">You've already got the basics covered.</h4><p style="font-size:17px" class="mute">Nothing in your answers points to an obvious leak. If something still feels slower than it should, it's worth a proper look together.</p>`)+
   `<form class="mailme"><label for="${id}-em">Want a copy? Leave your email.</label><div><input type="email" id="${id}-em" name="email" required autocomplete="email" placeholder="you@company.co.uk"><button class="do" type="submit">Email me my results</button></div><input class="bot" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true"><p role="status">Your answers come to me and I'll send your results over myself. No mailing list.</p></form><div class="fin"><p>Seven questions only show so much. In a free 30-minute audit we go through it properly, and you keep the written plan.</p><a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Book your free 30-minute audit</a><button class="do alt" data-restart style="min-height:52px">Start again</button></div>`}
- if(f){A.querySelector('h4').focus({preventScroll:true});const y=root.getBoundingClientRect().top;const hd=document.querySelector('header').offsetHeight;if(y<hd||y>innerHeight*.6)scrollTo({top:scrollY+y-hd-28})}};
+ if(f){A.querySelector('h4').focus({preventScroll:true});const y=root.getBoundingClientRect().top;const hd=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hd'));if(y<hd||y>innerHeight*.6)scrollTo({top:scrollY+y-hd-28})}};
 /* sends to Netlify Forms; the hidden form in the page body tells Netlify which fields to expect */
 root.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button'),n=f.querySelector('p'),em=f.email.value.trim();b.disabled=true;b.textContent='Sending';
  const data={'form-name':'audit-results',email:em,audit:{audit:'Quick audit','audit-sub':'Subcontractor','audit-ref':'Refurbishment'}[id],results:[...root.querySelectorAll('.rec')].map(x=>x.querySelector('b').textContent+': '+x.querySelector('p').textContent).join('\n')||'Basics covered',answers:ans.map((a,i)=>qs[i][0]+' '+qs[i][1][a][0]).join('\n'),'bot-field':f['bot-field'].value};
