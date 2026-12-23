@@ -7,3 +7,28 @@
   from = "/blog"
   to = "/guides/"
   status = 301
+
+[[redirects]]
+  from = "/audit"
+  to = "/#everyone-else"
+  status = 301
+
+[[redirects]]
+  from = "/services"
+  to = "/#services"
+  status = 301
+
+[[redirects]]
+  from = "/demo"
+  to = "/#demos"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/about"
+  to = "/ai-consultant-kent/"
+  status = 301
