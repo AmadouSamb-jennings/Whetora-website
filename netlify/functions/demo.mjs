@@ -3,7 +3,7 @@
    POST /api/demo -> { ok: true } booked | 409 time gone | 502 could not book (the page then falls back to an email request)
    Needs CALENDLY_TOKEN in Netlify's environment variables. The token never reaches the browser. */
 const API = 'https://api.calendly.com', SLUG = '30min', NOTICE = 48 * 36e5;
-const DEMOS = ['lead finding', 'call answering', 'CRM', 'reviews', 'content', 'website'];
+const DEMOS = ['lead finding', 'call answering', 'CRM', 'reviews', 'content', 'website', 'connected tools', 'job research', 'quote follow-up', 'quote drafting', 'proposal', 'job tracking'];
 const json = (body, status = 200, headers = {}) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...headers } });
 const call = async (path, body) => {
   const r = await fetch(path.startsWith('http') ? path : API + path, { method: body ? 'POST' : 'GET', headers: { Authorization: `Bearer ${process.env.CALENDLY_TOKEN}`, 'Content-Type': 'application/json' }, body: body && JSON.stringify(body), signal: AbortSignal.timeout(8000) });
