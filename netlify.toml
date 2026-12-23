@@ -2,3 +2,8 @@
   publish = "."
 [functions]
   directory = "netlify/functions"
+
+[[redirects]]
+  from = "/blog"
+  to = "/guides/"
+  status = 301
