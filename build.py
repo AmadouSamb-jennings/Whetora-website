@@ -129,4 +129,6 @@ cards=''.join(f'<a href="/guides/{p["slug"]}/"><img src="img/{p["img"]}.svg" wid
 s,n=re.subn(r'(<div class="posts">).*?(</div></div></section>)',lambda m:m[1]+cards+m[2],s,flags=re.S);assert n==1
 s,n=re.subn(r'<div class="fl"><nav aria-label="Services">.*?</nav></div>',lambda m:cols(),s,flags=re.S);assert n==1
 open(R+'index.html','w').write(s)
+X=os.path.join(os.path.dirname(os.path.abspath(__file__)),'extras')
+if os.path.isdir(X): shutil.copytree(X,R,dirs_exist_ok=True)
 print(made)
