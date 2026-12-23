@@ -5,3 +5,5 @@
 2. Add the article to G in `pages.py`. Copy the shape of an existing one and add `date='YYYY-MM-DD'`. Images: subcontractors, crm, voice, refurbishment, leads, reviews, content, custom, other.
 3. Run `SITE=/path/to/main-clone python3 build.py`. It is safe to run twice.
 4. After AJ approves: commit in the `main` clone and push to `main`. Netlify publishes it, using about 30 credits. Then push the new `pages.py` to this branch.
+
+`extras/` is copied into the site by build.py. It holds the function that tells Bing and other IndexNow engines about new pages after each publish, and its public key file. Commit those files to main with the next approved article.
