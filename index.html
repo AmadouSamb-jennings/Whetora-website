@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(()=>{const m=document.querySelector('meta[name=viewport]'),q=matchMedia('(orientation:portrait)'),f=()=>{m.content=Math.min(screen.width,screen.height)<480&&q.matches?'width=480':'width=device-width, initial-scale=1'};f();q.addEventListener?.('change',f)})()</script>
 <title>Whetora AI Systems | Systems for subcontractors and refurbishment companies</title>
 <meta name="description" content="Whetora builds systems that find projects early, chase quotes and answer calls for subcontractors, refurbishment companies and other growing businesses. Book a free system audit.">
 <meta name="claude:search" content="Homepage for Whetora AI Systems. Visitors pick subcontractor, refurbishment company or something else, then try a sample demo or take a seven-question audit that suggests which system to start with. Light lavender page with purple isometric 3D illustrations.">
@@ -18,21 +19,21 @@
 @font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:light;--bg:#F5F2FE;--ink:#17132B;--body:#4A4463;--purple:#6A4CE0;--deep:#4E32BC;--mid:#8F70F7;--soft:#D9CEFF;--line:#DED6F6;--pink:#F2679B}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{--hd:72px;scroll-behavior:smooth;scroll-padding-top:calc(var(--hd) + 16px)}@media(max-width:1100px){html{--hd:64px}}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{--hd:64px;scroll-behavior:smooth;scroll-padding-top:calc(var(--hd) + 16px)}@media(max-width:1100px){html{--hd:64px}}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
-h2{font-size:clamp(2rem,4.2vw,3rem)}
+h2{font-size:clamp(1.9rem,3.2vw,2.4rem)}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%;height:auto}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 :focus-visible{outline:3px solid var(--mid);outline-offset:3px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:14px;font-weight:600;font-size:16px;transition:background .2s,color .2s}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:13px;font-weight:600;font-size:16px;transition:background .2s,color .2s}
 .main{background:var(--purple);color:#fff}.main:hover{background:var(--deep)}
 .ghost{background:#fff;color:var(--ink)}.ghost:hover{background:var(--soft)}
-section{padding:104px 0}
-.sub{margin-top:16px;max-width:600px;color:var(--body);font-size:18px}
-@media(max-width:700px){section{padding:72px 0}}
+section{padding:64px 0}
+.sub{margin-top:12px;max-width:600px;color:var(--body);font-size:17px}
+@media(max-width:700px){section{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script>document.documentElement.dataset.view='home'</script>
@@ -41,18 +42,18 @@ section{padding:104px 0}
 
 <style>
 header{position:sticky;top:0;z-index:20;background:rgba(245,242,254,.97);backdrop-filter:blur(14px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
 .logo{display:flex;align-items:center;gap:10px;font:600 22px "Space Grotesk",sans-serif;letter-spacing:-.03em}
 .logo img{width:42px}
 .links{display:flex;gap:4px;padding:5px;border-radius:17px;background:#fff;box-shadow:0 10px 30px -16px rgba(78,50,188,.5),inset 0 0 0 1px var(--line);font-size:16px;font-weight:600}.links a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 17px;border-radius:12px;white-space:nowrap;transition:background .2s,color .2s}.links a:hover:not([aria-current]){background:var(--soft)}.links [aria-current]{background:var(--purple);color:#fff}.links .sh{display:none}
 .nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;white-space:nowrap}
 @media(max-width:1100px){.nav{flex-wrap:wrap;height:auto;gap:8px 16px;padding-top:10px;padding-bottom:10px}header{top:-54px}.links{order:3;width:100%}.links a{flex:1 1 auto;min-height:42px;padding:0 10px}}
-@media(max-width:700px){.links{font-size:14px;gap:2px;padding:4px}.links a{padding:0 4px}.links .lg{display:none}.links .sh{display:inline}}
+@media(max-width:700px){.links{font-size:16px;gap:2px;padding:4px}.links a{padding:0 4px}.links .lg{display:none}.links .sh{display:inline}}
 @media(max-width:350px){.links{font-size:12.5px;gap:0}.links a{padding:0 1px}}
 /* one page at a time; with no script every page simply shows in order */
 html[data-view=home] [data-page]:not([data-page~=home]){display:none}html[data-view=how] [data-page]:not([data-page~=how]){display:none}html[data-view=services] [data-page]:not([data-page~=services]){display:none}html[data-view=questions] [data-page]:not([data-page~=questions]){display:none}
-.links~*{flex:none}html:not([data-view=home]) section[data-page]{padding-top:56px}
-.next{padding:0 0 72px!important}#who~.next[data-page=home]{padding-top:64px!important}.next a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 32px;border-radius:24px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);transition:background .2s}.next a:hover{background:var(--soft)}.next small{display:block;font-size:15px;color:var(--body)}.next b{font:600 clamp(1.4rem,3vw,2rem)/1.2 "Space Grotesk",sans-serif;letter-spacing:-.02em}.next svg{flex:none;width:52px;height:52px;padding:14px;border-radius:16px;background:var(--purple);fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.links~*{flex:none}html:not([data-view=home]) section[data-page]{padding-top:40px}
+.next{padding:0 0 48px!important}#demos~.next[data-page=home]{padding-top:40px!important}.next a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 24px;border-radius:20px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);transition:background .2s}.next a:hover{background:var(--soft)}.next small{display:block;font-size:15px;color:var(--body)}.next b{font:600 clamp(1.4rem,3vw,2rem)/1.2 "Space Grotesk",sans-serif;letter-spacing:-.02em}.next svg{flex:none;width:52px;height:52px;padding:14px;border-radius:16px;background:var(--purple);fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <header><div class="wrap nav">
   <a href="#top" class="logo"><img src="img/logo.png" alt="" width="250" height="150">Whetora</a>
@@ -62,50 +63,43 @@ html[data-view=home] [data-page]:not([data-page~=home]){display:none}html[data-v
 
 <main id="top">
 <style>
-.hero{padding:28px 0 56px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:16px}
-.hero h1{font-size:clamp(2.3rem,4.5vw,3.7rem);font-weight:700}
-.hero .sub{margin-top:22px;max-width:500px}
-.peek{display:inline-flex;align-items:center;gap:13px;position:relative;z-index:1;padding:9px 20px 9px 10px;border-radius:18px;background:#fff;font-size:15px;line-height:1.3;color:var(--body);box-shadow:0 14px 34px -18px rgba(78,50,188,.55);transition:transform .2s,box-shadow .2s}.peek:hover{transform:translateY(-3px);box-shadow:0 20px 38px -16px rgba(78,50,188,.65)}.peek svg{width:46px;height:46px;padding:7px;border-radius:13px;background:var(--bg)}.peek b{display:block;color:var(--ink);font:600 17px/1.25 "Space Grotesk",sans-serif}.peek svg path{transition:transform .25s}.peek:hover svg path:first-child{transform:translateY(-3px)}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.note{margin-top:16px;font-size:15px;color:var(--body)}
-.side-pic{text-align:center}.ask-peek{margin-top:-34px}.side-pic .peek{text-align:left}@media(min-width:901px){.side-pic .peek:first-child{top:-18px}}.hero .pic{display:block;width:112%;max-width:none;margin-top:-34px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .pic{width:100%;max-width:560px;margin:0 auto}.side-pic{margin-top:20px}.hero{padding-top:36px}}
+.hero{padding:10px 0 40px!important;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:"say pic" "who who";align-items:center;gap:8px 40px}
+.say1{grid-area:say}.side-pic{grid-area:pic;position:relative}.pick1{grid-area:who;scroll-margin-top:0}
+.hero h1{font-size:clamp(2.1rem,3.2vw,2.75rem);font-weight:700}
+.hero .sub{max-width:560px}
+.peek{display:inline-flex;align-items:center;gap:13px;position:relative;z-index:1;padding:6px 16px 6px 7px;border-radius:15px;background:#fff;font-size:14px;line-height:1.25;color:var(--body);box-shadow:0 14px 34px -18px rgba(78,50,188,.55);transition:transform .2s,box-shadow .2s}.peek:hover{transform:translateY(-3px);box-shadow:0 20px 38px -16px rgba(78,50,188,.65)}.peek svg{width:38px;height:38px;padding:6px;border-radius:13px;background:var(--bg)}.peek b{display:block;color:var(--ink);font:600 16px/1.25 "Space Grotesk",sans-serif}.peek svg path{transition:transform .25s}.peek:hover svg path:first-child{transform:translateY(-3px)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.side-pic .peek{position:absolute;left:0;top:14px;z-index:2}.side-pic .ask-peek{left:auto;right:0;top:auto;bottom:4px}.hero .pic{display:block;width:min(100%,420px);margin:0 auto -14px}
+.pick1 h2{font-size:clamp(1.6rem,2.4vw,1.95rem)}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.door{display:grid;grid-template-columns:138px minmax(0,1fr);column-gap:12px;align-content:center;background:#fff;border-radius:20px;padding:12px 16px 12px 10px;transition:transform .25s,box-shadow .25s}
+.door:hover{transform:translateY(-4px);box-shadow:0 24px 40px -26px rgba(78,50,188,.5)}
+.door img{grid-row:span 3;align-self:center;width:100%;transition:transform .35s}.door:hover img{transform:translateY(-4px)}
+.door h3{font-size:20px}.door p{margin-top:5px;color:var(--body);font-size:15px;line-height:1.4}.door span{padding-top:7px;font-weight:600;font-size:15px;color:var(--purple)}
+.door.on{box-shadow:inset 0 0 0 2px var(--purple)}
+@media(min-width:1001px) and (min-height:760px){.door{display:flex;flex-direction:column;padding:10px 22px 18px}.door img{width:220px;align-self:center;margin-bottom:-4px}.door h3{font-size:22px}.door span{margin-top:auto}}
+@media(max-width:1000px){.doors{grid-template-columns:minmax(0,1fr);gap:10px}.door{grid-template-columns:158px minmax(0,1fr);padding:8px 18px 8px 8px}}
+@media(max-width:700px){.hero{padding:16px 0 36px!important}.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"say" "who" "pic";gap:22px}.hero h1{font-size:2.15rem}.ctas .btn{flex:1 1 auto}.side-pic{margin-top:4px}.hero .pic{width:100%;max-width:440px}}
 </style>
 <section class="hero" data-page="home"><div class="wrap">
-  <div>
+  <div class="say1">
     <h1>I build systems that find you work and chase it for you.</h1>
-    <p class="sub">They do the research, line up who to ring and keep following up while you're on the job. I specialise in subcontractors and refurbishment companies, and work with any business that has a process that keeps breaking.</p>
+    <p class="sub">I specialise in subcontractors and refurbishment companies, and work with any business that has a process that keeps breaking.</p>
     <div class="ctas"><a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Book a free system audit</a><a class="btn ghost" href="#demos">See it find work</a></div>
-    <p class="note">Free, no obligation, and you keep the written plan.</p>
+  </div>
+  <div class="pick1" id="who">
+    <h2>Which one sounds like you?</h2>
+  <div class="doors">
+    <a class="door" href="#subcontractors" data-go="subcontractors"><img src="img/subcontractors.svg" width="420" height="300" alt=""><h3>Subcontractors</h3><p>Find work early, know who to ring and never forget to follow up.</p><span>See it find you work</span></a>
+    <a class="door" href="#refurbishment" data-go="refurbishment"><img src="img/refurbishment.svg" width="420" height="300" alt=""><h3>Refurbishment companies</h3><p>Fit the client's budget, chase your trades and get every extra approved.</p><span>Price a refurb</span></a>
+    <a class="door" href="#everyone-else" data-go="everyone-else"><img src="img/other.svg" width="420" height="300" alt=""><h3>Something else?</h3><p>Manufacturers, accountants and anyone else. See where time and money slip away.</p><span>Take the quick audit</span></a>
+  </div>
   </div>
   <div class="side-pic">
     <a class="peek" href="#how"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7l17 9.5-17 9.5L7 16.500z" fill="#BBA8FF"/><path d="M7 23.500l17 9.500 17-9.500" fill="none" stroke="#8F70F7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M7 31.500l17 9.500 17-9.500" fill="none" stroke="#F2679B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg><span><b>How I get results</b>See the 5 steps</span></a>
     <img class="pic" src="img/hero.svg" width="720" height="640" alt="A small city block with a crane, scaffolding and a van. Pins mark the buildings where work is coming up.">
     <a class="peek ask-peek" href="#questions"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 9h32a4 4 0 014 4v18a4 4 0 01-4 4H24l-9 8v-8H8a4 4 0 01-4-4V13a4 4 0 014-4z" fill="#8F70F7"/><path d="M19 18a5 5 0 119 3c-2 2-4 2-4 5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="30.500" r="2.200" fill="#fff"/></svg><span><b>Any questions?</b>See the common ones</span></a>
-  </div>
-</div></section>
-
-<style>
-#who{padding:48px 0 104px}
-.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
-.door{display:flex;flex-direction:column;background:#fff;border-radius:26px;padding:18px 28px 28px;transition:transform .25s,box-shadow .25s}
-.door:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(78,50,188,.5)}
-.door img{width:100%;transition:transform .35s}.door:hover img{transform:translateY(-6px)}
-.door h3{font-size:26px;margin-top:4px}
-.door p{margin-top:10px;color:var(--body);font-size:16px}
-.door span{margin-top:auto;padding-top:20px;font-weight:600;color:var(--purple)}
-.door.on{box-shadow:inset 0 0 0 3px var(--purple)}
-@media(max-width:860px){.doors{grid-template-columns:minmax(0,1fr)}.door{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:16px;padding:18px}.door img{grid-row:span 3;align-self:center}.door h3{font-size:22px}.door span{padding-top:10px}}
-@media(max-width:400px){.door{grid-template-columns:92px minmax(0,1fr);column-gap:12px;padding:16px 14px}.door h3{font-size:20px}}
-</style>
-<section id="who" data-page="home"><div class="wrap">
-  <h2>Which one sounds like you?</h2>
-  <p class="sub">Pick one and an example opens just below.</p>
-  <div class="doors">
-    <a class="door" href="#subcontractors" data-go="subcontractors"><img src="img/subcontractors.svg" width="420" height="300" alt=""><h3>Subcontractors</h3><p>Find work early, know who to ring and never forget to follow up.</p><span>See it find you work</span></a>
-    <a class="door" href="#refurbishment" data-go="refurbishment"><img src="img/refurbishment.svg" width="420" height="300" alt=""><h3>Refurbishment companies</h3><p>Fit the job to the client's budget, chase your trades for prices and get every extra approved.</p><span>Price a refurb</span></a>
-    <a class="door" href="#everyone-else" data-go="everyone-else"><img src="img/other.svg" width="420" height="300" alt=""><h3>Something else?</h3><p>Manufacturers, accountants, service businesses. Find out where you're losing time and money.</p><span>Take the quick audit</span></a>
   </div>
 </div></section>
 
@@ -332,14 +326,14 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 </style>
 <section id="services" data-page="services"><div class="wrap">
   <h2>What I build</h2>
-  <p class="sub">Take one, or connect them so an enquiry goes from first call to finished job in one place. The sums are examples, so swap in your own numbers.</p>
+  <p class="sub">Take one, or connect them so an enquiry goes from first call to finished job in one place. Pick one and I'll have a demo built for you before we speak. The sums are examples.</p>
   <div class="svcs">
-    <article><img src="img/leads.svg" width="400" height="280" alt=""><h3>Lead finding</h3><p>Finds the projects and companies worth your time, with the right person to contact.</p><div class="cost"><b>£32,000 a year</b>Miss one £8,000 job every three months and that's what goes to someone else.</div></article>
-    <article><img src="img/voice.svg" width="400" height="280" alt=""><h3>24/7 call answering</h3><p>Picks up when you can't, takes the details, books the job and passes tricky calls to you.</p><div class="cost"><b>£48,000 a year</b>Miss three calls a month. If one of them each month was a £4,000 job, that's what you've lost.</div></article>
-    <article><img src="img/crm.svg" width="400" height="280" alt=""><h3>CRM and quote follow-up</h3><p>Logs enquiries, sends quotes and chases them, built around how you already sell.</p><div class="cost"><b>£60,000 waiting</b>That's ten £6,000 quotes nobody has chased. Some only need a phone call.</div></article>
-    <article><img src="img/reviews.svg" width="400" height="280" alt=""><h3>Reviews and past clients</h3><p>Asks for a review after every job, and turns old customers into new work.</p><div class="cost"><b>£7,500 sitting there</b>Say you have 50 past customers. That's one in ten coming back for a £1,500 job.</div></article>
-    <article><img src="img/content.svg" width="400" height="280" alt=""><h3>Content</h3><p>Turns one idea into weeks of posts that sound like you, scheduled across your channels.</p><div class="cost"><b>Nearly 10 working days a year</b>That's what an hour and a half a week writing posts adds up to.</div></article>
-    <article><img src="img/custom.svg" width="400" height="280" alt=""><h3>Websites and custom builds</h3><p>Websites, dashboards and portals, plus the links that get your tools talking to each other.</p><div class="cost"><b>Over 4 weeks a year</b>That's 45 minutes a day of copying things from one app to another.</div></article>
+    <article><img src="img/leads.svg" width="400" height="280" alt=""><h3>Lead finding</h3><p>Finds the projects and companies worth your time, with the right person to contact.</p><div class="cost"><b>£32,000 a year</b>Miss one £8,000 job every three months and that's what goes to someone else.</div><button class="askdemo" type="button" data-demo="lead finding" aria-label="Ask for a demo of lead finding">Ask for a demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+    <article><img src="img/voice.svg" width="400" height="280" alt=""><h3>24/7 call answering</h3><p>Picks up when you can't, takes the details, books the job and passes tricky calls to you.</p><div class="cost"><b>£48,000 a year</b>Miss three calls a month. If one of them each month was a £4,000 job, that's what you've lost.</div><button class="askdemo" type="button" data-demo="call answering" aria-label="Ask for a demo of 24/7 call answering">Ask for a demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+    <article><img src="img/crm.svg" width="400" height="280" alt=""><h3>CRM and quote follow-up</h3><p>Logs enquiries, sends quotes and chases them, built around how you already sell.</p><div class="cost"><b>£60,000 waiting</b>That's ten £6,000 quotes nobody has chased. Some only need a phone call.</div><button class="askdemo" type="button" data-demo="CRM" aria-label="Ask for a demo of crm and quote follow-up">Ask for a demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+    <article><img src="img/reviews.svg" width="400" height="280" alt=""><h3>Reviews and past clients</h3><p>Asks for a review after every job, and turns old customers into new work.</p><div class="cost"><b>£7,500 sitting there</b>Say you have 50 past customers. That's one in ten coming back for a £1,500 job.</div><button class="askdemo" type="button" data-demo="reviews" aria-label="Ask for a demo of reviews and past clients">Ask for a demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+    <article><img src="img/content.svg" width="400" height="280" alt=""><h3>Content</h3><p>Turns one idea into weeks of posts that sound like you, scheduled across your channels.</p><div class="cost"><b>Nearly 10 working days a year</b>That's what an hour and a half a week writing posts adds up to.</div><button class="askdemo" type="button" data-demo="content" aria-label="Ask for a demo of content">Ask for a demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
+    <article><img src="img/custom.svg" width="400" height="280" alt=""><h3>Websites and custom builds</h3><p>Websites, dashboards and portals, plus the links that get your tools talking to each other.</p><div class="cost"><b>Over 4 weeks a year</b>That's 45 minutes a day of copying things from one app to another.</div><button class="askdemo" type="button" data-demo="website" aria-label="Ask for a demo of websites and custom builds">Ask for a demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>
   </div>
 </div></section>
 
@@ -373,7 +367,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
 .end .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
 .end h2{font-size:clamp(2.2rem,5vw,3.6rem)}.end .sub{color:#EDE7FF}.end .ghost{margin-top:30px}
 .end small{display:block;margin-top:16px;font-size:15px}.end small a{text-decoration:underline;text-underline-offset:3px}
-.reach{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}.end .reach{margin-top:18px;font-size:16px}.reach a{display:inline-flex;align-items:center;min-height:44px}.end .reach a:not(.wa){text-decoration:underline;text-underline-offset:3px}.float{position:fixed;right:max(22px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));z-index:30;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#25D366;box-shadow:0 10px 26px -6px rgba(23,19,43,.5);transition:transform .2s}.float:hover{transform:scale(1.07)}.float svg{width:34px;height:34px;fill:#fff}@media(max-width:700px){.float{right:16px;bottom:16px;width:56px;height:56px}}@media(max-width:1340px){footer{padding-bottom:96px!important}}
+.msgme{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}.end .msgme{margin-top:18px;font-size:16px}.msgme a{display:inline-flex;align-items:center;min-height:44px}.end .msgme a:not(.wa){text-decoration:underline;text-underline-offset:3px}.float{position:fixed;right:max(22px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));z-index:30;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#25D366;box-shadow:0 10px 26px -6px rgba(23,19,43,.5);transition:transform .2s}.float:hover{transform:scale(1.07)}.float svg{width:34px;height:34px;fill:#fff}@media(max-width:700px){.float{right:16px;bottom:16px;width:56px;height:56px}}@media(max-width:1340px){footer{padding-bottom:96px!important}}
 .wa{gap:9px;padding:0 16px 0 7px;border-radius:12px;background:#fff;color:var(--ink);font-weight:600}.wa:hover{background:var(--soft)}.wa svg{width:30px;height:30px;padding:5px;border-radius:9px;background:#25D366;fill:#fff}
 footer{background:var(--ink);color:#C5BDE4;padding:30px 0;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
@@ -382,12 +376,40 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 <section class="end"><div class="wrap">
   <div><h2>Tell me what's slowing you down.</h2><p class="sub">You get a free audit and a written plan to keep, whether we work together or not.</p>
   <a class="btn ghost" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Book a free system audit</a>
-  <div class="reach"><span>Prefer to message?</span><a class="wa" href="https://wa.me/447477941101?text=Hi%20AJ%2C%20I%27ve%20just%20been%20on%20your%20website." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a href="mailto:aj@whetora.com">aj@whetora.com</a></div></div>
+  <div class="msgme"><span>Prefer to message?</span><a class="wa" href="https://wa.me/447477941101?text=Hi%20AJ%2C%20I%27ve%20just%20been%20on%20your%20website." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a href="mailto:aj@whetora.com">aj@whetora.com</a></div></div>
   <img src="img/leads.svg" width="400" height="280" alt="">
 </div></section>
 </main>
+<form name="demo-request" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="subject"><input name="name"><input type="email" name="email"><input name="demo"><input name="time"><input name="status"><input name="business"><input name="add-to-calendar"><input name="bot-field"></form>
 <form name="audit-results" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="email" name="email"><input name="audit"><textarea name="results"></textarea><textarea name="answers"></textarea><input name="bot-field"></form>
-<footer><div class="wrap"><span>© 2026 Whetora AI Systems, Canterbury, UK</span><span class="reach"><a class="wa" href="https://wa.me/447477941101?text=Hi%20AJ%2C%20I%27ve%20just%20been%20on%20your%20website." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a href="mailto:aj@whetora.com">aj@whetora.com</a></span></div></footer>
+<style>
+#demos>.wrap{max-width:1200px}#demos h2{font-size:clamp(1.9rem,3.2vw,2.5rem)}#demos .sub{font-size:17px}.tabs{margin-top:20px}.panel{margin-top:14px}.eg{margin-top:12px;padding:11px 16px;font-size:15px}
+.aud{margin-top:52px}.aud h3{font-size:clamp(1.7rem,2.6vw,2.2rem)}.aud>div:first-child>p{font-size:16px}
+.audit{padding:26px 30px 30px;min-height:400px}.audit h4{font-size:clamp(1.4rem,2.2vw,1.7rem);margin:6px 0 18px}.opts{gap:10px}.opts button{min-height:56px}.rec img{width:min(100%,190px)}
+.app{min-height:560px}.view{padding:22px}.view h3{font-size:24px}.view .lede{margin:4px 0 14px}.set{padding:20px 24px}.set h4:not(:first-child){margin-top:14px}.res{padding:20px 24px 24px}
+@media(min-width:901px){.room svg{max-height:440px}.pl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.svcs article{position:relative;border-radius:22px}.askdemo{width:100%;display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;margin-top:10px;border-radius:13px;background:var(--purple);color:#fff;font-weight:600;transition:background .2s}.askdemo::after{content:"";position:absolute;inset:0;border-radius:22px}.askdemo svg{width:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}.svcs article:hover .askdemo{background:var(--deep)}.svcs article:hover .askdemo svg{transform:translateX(4px)}.askdemo:focus-visible{outline:0}.askdemo:focus-visible::after{outline:3px solid var(--mid);outline-offset:4px}.svcs img{transition:transform .3s}.svcs article:hover img{transform:translateY(-5px)}
+.svcs img{max-width:280px;margin-left:auto;margin-right:auto}
+.deck{margin-top:28px;gap:18px}.deck h3{font-size:clamp(1.5rem,2.5vw,2rem);margin-top:14px}.deck p{margin-top:10px}
+@media(min-width:901px){.deck li{min-height:360px;padding:30px 36px 80px}.down{bottom:14px}.vis{padding:18px 20px}.vis .cap{margin-bottom:12px}.cmp{margin-top:10px}.leak{gap:7px}.leak div{height:42px}}
+.howend{margin-top:32px}
+.end{padding:56px 0!important}.end h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}.end .btn.ghost{margin-top:22px}.end img{max-width:300px;justify-self:center}
+.faq{gap:9px}.faq summary{padding:14px 20px;font-size:17px}.faq p{padding:0 20px 16px}
+@media(max-width:700px){.audit{padding:18px 18px 22px;min-height:0}.view{padding:18px 16px}.set,.res{padding:18px 18px}.tabs button,.rtab button,.ticks button,.pickr button,.wins button,.side button{font-size:15px}.deck li{padding:24px 24px 84px}.svcs{gap:26px!important}.svcs article{display:grid;grid-template-columns:166px minmax(0,1fr);column-gap:14px;align-content:start}.svcs article>*{grid-column:2}.svcs article>img{grid-column:1;grid-row:1/3;align-self:center;max-width:100%}.svcs article>.cost,.svcs article>.askdemo{grid-column:1/-1}.svcs article>.cost{margin-top:12px}.svcs article>p{margin-bottom:0}.end img{display:none}}
+.next[data-page=how],.next[data-page=services]{padding-top:32px!important}
+</style>
+<style>
+.dlg{width:min(760px,calc(100% - 28px));max-height:calc(100dvh - 28px);margin:auto;border:0;padding:0;border-radius:26px;background:#fff;color:var(--ink);overflow:auto;box-shadow:0 40px 90px -20px rgba(23,19,43,.6)}.dlg::backdrop{background:rgba(23,19,43,.6)}
+.dlg-in{padding:26px 30px 30px;position:relative}.dlg h3{font-size:clamp(1.6rem,3vw,2rem);padding-right:50px;outline:0}.dlg-in>p{margin-top:8px;color:var(--body)}
+.dlg .x{position:absolute;right:18px;top:18px;width:44px;height:44px;border-radius:13px;background:var(--bg);display:grid;place-items:center;z-index:1}.dlg .x:hover{background:var(--soft)}.dlg .x svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.dlg form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.when{grid-column:1/-1}.when h4{display:flex;align-items:center;gap:8px;font:600 18px "Space Grotesk",sans-serif;margin:4px 0 8px}.when h4 small{flex:1;font:400 14px Inter,sans-serif;color:var(--body)}.when h4 button{width:44px;height:40px;border-radius:11px;background:var(--bg);display:grid;place-items:center}.when h4 button:hover:not(:disabled){background:var(--soft)}.when h4 button:disabled{opacity:.35;cursor:default}.when h4 svg{width:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}.times{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px;margin-top:9px}.days button,.times button{border-radius:11px;background:var(--bg);font-weight:600;transition:background .15s}.days button{padding:7px 2px;line-height:1.3}.days small{display:block;font-weight:400;font-size:14px;color:var(--body)}.times button{min-height:44px;font-size:15px}.days button:hover:not([aria-pressed=true]),.times button:hover:not([aria-pressed=true]){background:var(--soft)}.days [aria-pressed=true],.times [aria-pressed=true]{background:var(--purple);color:#fff}.days [aria-pressed=true] small{color:#EDE7FF}.dlg .err{grid-column:1/-1;color:#A3265C;font-weight:600}.dlg .err:empty{display:none}.dlg label small{font-weight:400;color:var(--body)}.dlg label{display:grid;gap:6px;font-weight:600}.dlg .wide{grid-column:1/-1}.dlg input{width:100%;height:50px;padding:0 14px;border:0;border-radius:12px;background:var(--bg);box-shadow:inset 0 0 0 2px var(--soft);font:16px Inter,sans-serif;color:var(--ink)}.dlg input:focus{outline:0;box-shadow:inset 0 0 0 2px var(--purple)}.dlg .bot{position:absolute;left:-9999px}
+
+.dlg .tick{display:grid;place-items:center;width:64px;height:64px;margin-bottom:16px;border-radius:20px;background:#DDF3E7}.dlg .tick svg{width:32px;fill:none;stroke:#0F6B3F;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.dlg .btn{margin-top:22px}
+@media(max-width:700px){.times{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:560px){.dlg-in{padding:22px 20px 24px}}
+</style>
+<dialog class="dlg" id="demodlg" aria-labelledby="demoh"><div class="dlg-in"></div></dialog>
+<footer><div class="wrap"><span>© 2026 Whetora AI Systems, Canterbury, UK</span><span class="msgme"><a class="wa" href="https://wa.me/447477941101?text=Hi%20AJ%2C%20I%27ve%20just%20been%20on%20your%20website." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a><a href="mailto:aj@whetora.com">aj@whetora.com</a></span></div></footer>
 <a class="float" href="https://wa.me/447477941101?text=Hi%20AJ%2C%20I%27ve%20just%20been%20on%20your%20website." target="_blank" rel="noopener" aria-label="Message AJ on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 
 <script>
@@ -677,7 +699,7 @@ const drawAudit=f=>{const n=ans.length,A=root;
  else{const pts={},why={};ans.forEach((a,q)=>{const o=qs[q][1][a];Object.entries(o[1]||{}).forEach(([k,p])=>{pts[k]=(pts[k]||0)+p;if(o[2]&&p>=(why[k]?.[0]||0))why[k]=[p,o[2]]})});
   const top=Object.keys(pts).filter(k=>pts[k]>=2&&why[k]).sort((a,b)=>pts[b]-pts[a]).slice(0,2),pick=Object.keys(qs.at(-1)[1][ans.at(-1)][1]||{})[0];if(pick&&!top.includes(pick)){top.pop();top.unshift(pick)}
   A.innerHTML=(top.length?`<h4 tabindex="-1">Based on your answers, I'd start with ${top.length>1?'these two':'this'}.</h4><div class="recs">${top.map(k=>`<div class="rec"><img src="img/${svc[k][1]}.svg" width="400" height="280" alt=""><b>${svc[k][0]}</b><p>${say(why[k][1])}</p>${svc[k][2]?`<button class="do alt see" data-see="${svc[k][2]}">See it in the demo</button>`:''}</div>`).join('')}</div>`:`<h4 tabindex="-1">You've already got the basics covered.</h4><p style="font-size:17px" class="mute">Nothing in your answers points to an obvious leak. If something still feels slower than it should, it's worth a proper look together.</p>`)+
-  `<form class="mailme"><label for="${id}-em">Want a copy? Leave your email.</label><div><input type="email" id="${id}-em" name="email" required autocomplete="email" placeholder="you@company.co.uk"><button class="do" type="submit">Email me my results</button></div><input class="bot" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true"><p role="status">Your answers come to me and I'll send your results over myself. No mailing list.</p></form><div class="fin"><p>Seven questions only show so much. In a free 30-minute audit we go through it properly, and you keep the written plan.</p><a class="btn main" href="https://calendly.com/aj-whetora" target="_blank" rel="noopener">Book your free 30-minute audit</a><button class="do alt" data-restart style="min-height:52px">Start again</button></div>`}
+  `<form class="mailme"><label for="${id}-em">Want a copy? Leave your email.</label><div><input type="email" id="${id}-em" name="email" required autocomplete="email" placeholder="you@company.co.uk"><button class="do" type="submit">Email me my results</button></div><input class="bot" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true"><p role="status">Your answers come to me and I'll send your results over myself. No mailing list.</p></form><div class="fin"><p>Seven questions only show so much. In a free 30-minute audit we go through it properly, and you keep the written plan.</p><a class="btn main" href="https://calendly.com/aj-whetora/30min?a1=${encodeURIComponent(`I took the audit on your website. It suggested: ${top.map(k=>svc[k][0]).join(' and ')||'nothing urgent'}.\nMy business is: `)}&amp;utm_source=whetora.com&amp;utm_content=audit" target="_blank" rel="noopener">Book your free 30-minute audit</a><button class="do alt" data-restart style="min-height:52px">Start again</button></div>`}
  if(f){A.querySelector('h4').focus({preventScroll:true});const y=root.getBoundingClientRect().top;const hd=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hd'));if(y<hd||y>innerHeight*.6)scrollTo({top:scrollY+y-hd-28})}};
 /* sends to Netlify Forms; the hidden form in the page body tells Netlify which fields to expect */
 root.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button'),n=f.querySelector('p'),em=f.email.value.trim();b.disabled=true;b.textContent='Sending';
@@ -686,6 +708,35 @@ root.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f
  catch{b.disabled=false;b.textContent='Try again';n.innerHTML='That didn\'t send. Try again, or email me at <a href="mailto:aj@whetora.com">aj@whetora.com</a>.'}});
 root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.type==='submit'&&b.closest('form'))return;if(b.dataset.see){see(b.dataset.see);return}if(b.dataset.a)ans.push(+b.dataset.a);else if('back' in b.dataset)ans.pop();else ans=[];drawAudit(1)});
 drawAudit()};
+/* ask for a demo: name, email and a time in one box, then an email to AJ */
+{const D=$('demodlg'),B=D.firstElementChild,X='<button class="x" type="button" data-x aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>';let who={},pick={},pg=0,days=[],byDay=null;
+const LIVE=/(^|\.)(whetora\.com|netlify\.app)$|^127\.0\.0\.1$/.test(location.hostname);
+const an=n=>/^[aeiou]/i.test(n)?'an':'a',arr=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+/* weekdays only, two days' notice so there is time to build, no bank holidays */
+const off=['2026-12-25','2026-12-28','2027-01-01','2027-03-26','2027-03-29','2027-05-03','2027-05-31','2027-08-30','2027-12-27','2027-12-28'];
+const getDays=()=>{const t=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(new Date()),d=new Date(t+'T12:00:00Z'),o=[];d.setUTCDate(d.getUTCDate()+3);while(o.length<20){const k=d.toISOString().slice(0,10);if(d.getUTCDay()%6&&!off.includes(k))o.push(k);d.setUTCDate(d.getUTCDate()+1)}return o};
+const fmt=(k,o)=>new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',...o}).format(new Date(k+'T12:00:00Z')),slots=Array.from({length:16},(_,i)=>[9+(i>>1),i%2*30]),clock=([h,m])=>`${h%12||12}:${m?'30':'00'}${h<12?'am':'pm'}`,p2=n=>String(n).padStart(2,'0');
+/* AJ's real free times from Calendly; if they can't be fetched, offer ordinary weekday times and send a request instead */
+const lon=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}),ukDay=iso=>{const o=Object.fromEntries(lon.formatToParts(new Date(iso)).map(x=>[x.type,x.value]));return[`${o.year}-${o.month}-${o.day}`,[+o.hour,+o.minute]]};
+const load=async()=>{byDay=null;days=getDays();if(LIVE)try{const q=await fetch('/api/demo',{signal:AbortSignal.timeout?.(9000)});if(q.ok){const m={};(await q.json()).slots.forEach(iso=>{const[k,t]=ukDay(iso);if(!off.includes(k))(m[k]=m[k]||[]).push({t,iso})});if(Object.keys(m).length){byDay=m;days=Object.keys(m).sort()}}}catch{}};
+const times=()=>byDay?byDay[pick.day]:slots.map(t=>({t})),pages=()=>Math.max(1,Math.ceil(days.length/5));
+const drawWhen=()=>{B.querySelector('.when').innerHTML=`<h4>Pick a time<small>UK time, 30 minutes</small><button type="button" data-pg="-1" aria-label="Earlier dates" ${pg?'':'disabled'}>${arr('M15 5l-7 7 7 7')}</button><button type="button" data-pg="1" aria-label="Later dates" ${pg<pages()-1?'':'disabled'}>${arr('M9 5l7 7-7 7')}</button></h4><div class="days">${days.slice(pg*5,pg*5+5).map(k=>`<button type="button" data-day="${k}" aria-pressed="${k===pick.day}"><small>${fmt(k,{weekday:'short'})}</small>${fmt(k,{day:'numeric',month:'short'})}</button>`).join('')}</div><div class="times">${times().map((x,i)=>`<button type="button" data-t="${i}" aria-pressed="${i===pick.t}">${clock(x.t)}</button>`).join('')}</div>`};
+document.querySelector('.svcs').addEventListener('click',e=>{const a=e.target.closest('.askdemo');if(!a)return;who.demo=a.dataset.demo;pg=0;pick={};
+ B.innerHTML=X+`<h3 id="demoh" tabindex="-1">Let's get your ${who.demo} demo built</h3><p>I'll have it ready to show you on our call.</p><form><label>Name<input name="name" required autocomplete="name" maxlength="80"></label><label>Email<input type="email" name="email" required autocomplete="email" maxlength="120"></label><label class="wide"><span>What does your business do? <small>(optional)</small></span><input name="business" maxlength="160" placeholder="For example, roofing across Kent"></label><input class="bot" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="when"></div><p class="err" role="alert"></p><button class="btn main wide" type="submit" style="margin:2px 0 0">Book my demo</button></form>`;
+ ['name','email','business'].forEach(k=>{if(who[k])B.querySelector(`[name=${k}]`).value=who[k]});const W=B.querySelector('.when');W.innerHTML='<h4>Pick a time</h4><p class="mute" role="status">Finding free times</p>';load().then(()=>{if(!W.isConnected)return;pick={day:days[0]};drawWhen()});D.showModal?D.showModal():D.setAttribute('open','');D.scrollTop=0;B.querySelector('h3').focus({preventScroll:true})});
+D.addEventListener('submit',async e=>{e.preventDefault();const F=e.target,f=new FormData(F),err=F.querySelector('.err'),btn=F.querySelector('[type=submit]');['name','email','business','bot-field'].forEach(k=>who[k]=(f.get(k)||'').trim());
+ if(pick.t===undefined){err.textContent='Pick a time for the call.';return}
+ const slot=times()[pick.t],[h,m]=slot.t,end=h*60+m+30,ds=pick.day.replace(/-/g,''),when=`${fmt(pick.day,{weekday:'long',day:'numeric',month:'long'})} at ${clock(slot.t)}`,
+ cal='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:`${who.demo[0].toUpperCase()+who.demo.slice(1)} demo with ${who.name}`,dates:`${ds}T${p2(h)}${p2(m)}00/${ds}T${p2(end/60|0)}${p2(end%60)}00`,ctz:'Europe/London',add:who.email,details:`Demo: ${who.demo}\nBusiness: ${who.business||'not given'}`});
+ err.textContent='';btn.disabled=true;btn.textContent='Sending';let live=LIVE,booked=false;
+ try{if(live&&slot.iso){const q=await fetch('/api/demo',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:who.name,email:who.email,business:who.business,demo:who.demo,start:slot.iso,timezone:Intl.DateTimeFormat().resolvedOptions().timeZone,bot:who['bot-field']})}).catch(()=>({}));
+   if(q.status===409){await load();pg=0;pick={day:days[0]};drawWhen();btn.disabled=false;btn.textContent='Book my demo';err.textContent='Sorry, that time has just gone. Pick another one.';return}booked=!!q.ok}
+  if(live){const q=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({'form-name':'demo-request',subject:`${who.name} ${booked?'booked':'wants'} ${an(who.demo)} ${who.demo} demo: ${when}`,name:who.name,email:who.email,demo:who.demo,time:when+' (UK time)',business:who.business||'Not given',status:booked?'Booked in Calendly, already in your calendar':'NOT in your calendar yet. Use the link below to add it and send the invite','add-to-calendar':booked?'Not needed':cal,'bot-field':who['bot-field']})});if(!q.ok&&!booked)throw 0}
+  B.innerHTML=X+'<span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span><h3 id="demoh" tabindex="-1"></h3><p></p><p></p><button class="btn main" type="button" data-x>Done</button>';
+  const[a,b]=B.querySelectorAll('p');B.querySelector('h3').textContent=`${booked?'You\'re booked':'Got it'}, ${who.name.split(' ')[0]}`;a.textContent=`${when}. I'll have ${an(who.demo)} ${who.demo} demo built for you by then.`;b.textContent=booked?`Your invite is on its way to ${who.email}.`:live?`I'll send your invite to ${who.email}.`:'This is the preview, so nothing was sent.';D.scrollTop=0;B.querySelector('h3').focus({preventScroll:true})}
+ catch{btn.disabled=false;btn.textContent='Try again';err.innerHTML='That didn\'t send. Try again, or email me at <a href="mailto:aj@whetora.com">aj@whetora.com</a>.'}});
+D.addEventListener('click',e=>{if(e.target===D||e.target.closest('[data-x]')){D.close?D.close():D.removeAttribute('open');return}const b=e.target.closest('.when button');if(!b)return;const d=b.dataset,sel=d.day?`[data-day="${d.day}"]`:d.t?`[data-t="${d.t}"]`:`[data-pg="${d.pg}"]`;
+ if(d.pg)pg=Math.max(0,Math.min(pages()-1,pg+ +d.pg));if(d.day&&d.day!==pick.day)pick={day:d.day};if(d.t){pick.t=+d.t;B.querySelector('.err').textContent=''}if(d.pg)pick={day:days[pg*5]};drawWhen();B.querySelector(sel)?.focus({preventScroll:true})})}
 const jump=(app,panel)=>k=>document.querySelector(`#${panel} [data-app=${app}][data-to=${k}]`).click();
 makeAudit('audit',anySvc,anyQs);makeAudit('audit-sub',subSvc,subQs,jump('sub','subcontractors'));makeAudit('audit-ref',refSvc,refQs,k=>{planTab(k);$('refurbishment').querySelector('.screen').scrollIntoView()});
 fromHash();
