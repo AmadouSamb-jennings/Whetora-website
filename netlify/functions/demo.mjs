@@ -8,7 +8,7 @@ const json = (body, status = 200, headers = {}) => new Response(JSON.stringify(b
 const call = async (path, body) => {
   const r = await fetch(path.startsWith('http') ? path : API + path, { method: body ? 'POST' : 'GET', headers: { Authorization: `Bearer ${process.env.CALENDLY_TOKEN}`, 'Content-Type': 'application/json' }, body: body && JSON.stringify(body), signal: AbortSignal.timeout(8000) });
   const d = await r.json().catch(() => ({}));
-  if (!r.ok) { console.error('Calendly', r.status, path.split('?')[0], d.title || '', d.message || ''); throw Object.assign(new Error('calendly'), { status: r.status }) }
+  if (!r.ok) { console.error('Calendly', r.status, path.split('?')[0], d.title || '', d.message || '', JSON.stringify((d.details || []).map(x => ({ parameter: x.parameter, message: x.message, code: x.code })))); throw Object.assign(new Error('calendly'), { status: r.status }) }
   return d;
 };
 let type;
@@ -36,7 +36,15 @@ export default async req => {
     if (!(await freeTimes()).includes(when)) return json({ error: 'gone' }, 409);
     let timezone = 'Europe/London'; try { new Intl.DateTimeFormat('en', { timeZone: b.timezone }); if (b.timezone) timezone = b.timezone } catch { }
     const q = (t.custom_questions || []).find(x => x.enabled !== false), place = t.locations?.[0]?.kind;
-    await call('/invitees', { event_type: t.uri, start_time: when, invitee: { name, email, timezone }, ...(place && { location: { kind: place } }), ...(q && { questions_and_answers: [{ question: q.name, answer: `Demo request: ${b.demo}\nBusiness: ${business || 'not given'}`, position: q.position ?? 0 }] }), tracking: { utm_source: 'whetora.com', utm_content: `${b.demo} demo` } });
+    const base = { event_type: t.uri, start_time: when, invitee: { name, email, timezone } };
+    const location = place && { location: { kind: place } }, tracking = { tracking: { utm_source: 'whetora.com', utm_content: `${b.demo} demo` } };
+    const answers = q && { questions_and_answers: [{ question: q.name, answer: `Demo request: ${b.demo}. Business: ${business || 'not given'}`, position: q.position ?? 0 }] };
+    /* If Calendly refuses an optional extra (400), drop it and try again: the booking matters most, and the alert email has every detail. */
+    const tries = [{ ...location, ...answers, ...tracking }, { ...location, ...answers }, { ...location, ...tracking }, { ...location }, {}];
+    for (let i = 0; ; i++) {
+      try { await call('/invitees', { ...base, ...tries[i] }); console.log('Booked, try', i + 1, 'location', place, 'question type', q?.type); break }
+      catch (e) { if (e.status !== 400 || i === tries.length - 1) throw e }
+    }
     return json({ ok: true });
   } catch (e) { return json({ error: 'calendly', status: e.status }, 502) }
 };
