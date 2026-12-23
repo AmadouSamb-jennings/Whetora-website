@@ -249,7 +249,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--purple);cursor:point
   </div>
 
   <div class="panel" role="tabpanel" id="subcontractors" aria-labelledby="t-subcontractors">
-    <p class="eg"><b>Just one example</b><span>Yours could answer calls, run quotes or something else. <a href="#services">See what else I build</a></span><a class="skip2" href="#audit-sub-wrap">Take the 1-minute audit</a></p>
+    <p class="eg"><b>Just one example</b><span>Yours could answer calls, run quotes or something else. <a href="#services">See what else I build</a></span><button class="skip2" type="button" aria-controls="audit-sub-wrap" aria-expanded="false">Take the 1-minute audit</button></p>
     <div class="screen" id="subscreen"><div class="bar"><span class="firm"><i>N</i>Northgate Electrical</span><small>Sample data</small></div>
       <div class="app" id="app-sub"><nav class="side" aria-label="Demo screens"></nav><div class="view"></div></div></div>
     <div class="aud" id="audit-sub-wrap"><div><h3>Where are you losing work?</h3><p>You might be great at quoting and still be short of jobs, or the other way round. Seven quick questions, about a minute, no email needed.</p></div><div class="screen"><div class="audit" id="audit-sub"></div></div></div>
@@ -407,11 +407,19 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 #app-sub .mail{padding:12px 16px;max-height:200px;overflow:auto}#app-sub .mail dl{padding-bottom:8px;margin-bottom:8px}#app-sub .stepsb{margin-bottom:10px}#app-sub .stepsb button{min-height:48px;padding:4px}#app-sub .acts{margin-top:10px}#app-sub .sortby{margin-top:0}
 #app-sub .pipe{margin-bottom:10px}#app-sub .pipe div{display:flex;align-items:baseline;gap:7px;padding:8px 12px;line-height:1.2}#app-sub .pipe b{font-size:20px}#app-sub .fol{padding:10px 16px;margin-bottom:8px}#app-sub .fol .acts{margin:0}#app-sub .fol .mute b{font-weight:600}
 #app-sub .qgrid{grid-template-columns:260px minmax(0,1fr);gap:12px}#app-sub .qgrid select{height:44px;margin-bottom:10px}#app-sub .types{gap:5px;margin-bottom:10px}#app-sub .types button{min-height:44px}#app-sub .tot{font-size:28px;margin-bottom:10px}#app-sub .qgrid .mute{margin-top:2px!important}#app-sub .doc{padding:14px 20px}#app-sub .dh{padding-bottom:10px;border-width:2px}#app-sub .dh strong{font-size:17px}#app-sub .lines{margin:8px 0 4px}#app-sub .lines td{padding:5px 0}#app-sub .lines th{padding-bottom:4px}#app-sub .chase{margin-top:10px!important}
-.eg .skip2{margin-left:auto}@media(min-width:701px) and (max-width:900px){.eg{flex-wrap:wrap}.eg>span{flex:1 1 380px}.eg .skip2{margin-left:0}}
+.eg .skip2{margin-left:auto}@media(min-width:701px) and (max-width:900px){.eg{flex-wrap:wrap}.eg>span{flex:1 1 200px}}
 @media(max-width:1000px){#app-sub .qgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){#app-sub,#app-sub .two.eq{grid-template-columns:minmax(0,1fr)}#app-sub .side{padding:8px}#app-sub .side button{min-height:44px}#app-sub .view{min-height:0}.jobs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){#app-sub .view{padding:14px}.eg .skip2{margin-left:0}#app-sub .fol{display:flex}#app-sub .pipe{grid-template-columns:repeat(2,minmax(0,1fr))}#app-sub .pipe div:last-child{display:none}#app-sub .nightbx .night{display:none}#app-sub .nightbx h4{display:none}#app-sub .nightbx{padding:0;background:none}#app-sub .nightbx .do{width:100%}.jt button{flex:1 1 30%;padding:0 8px}.jt .dq{flex:1 1 100%}#app-sub .bx.doc .rt{display:none}.jobs .jobc:nth-child(4){display:none}#app-sub .jobs:has(>:nth-child(5)) .jobc{display:flex}#app-sub .mail{max-height:230px}#app-sub .two.eq>:last-child{display:none}}
 @media(min-width:701px) and (max-width:900px){.nav{gap:10px!important}.links a{padding-left:9px!important;padding-right:9px!important;font-size:15px}.nav .btn{padding:0 13px}}
+#demos{padding-top:44px!important;padding-bottom:44px!important}#demos .sub{max-width:none!important;margin-top:8px}#demos .tabs{margin-top:14px}#subcontractors{margin-top:10px}#subcontractors .eg{margin-top:0;padding:6px 8px 6px 14px;border-radius:14px}#subcontractors .screen{margin-top:10px}#subcontractors .ask{margin-top:14px}#subcontractors .ask p{max-width:none;font-size:16px}
+.skip2{flex:none;min-height:44px;padding:0 16px;border-radius:10px;background:#3F3570;color:#fff;font-weight:600;font-size:15px;transition:background .2s}.skip2:hover{background:#51458C}
+#subcontractors .aud{display:none;margin-top:10px}#subcontractors.auditing .aud{display:grid}#subcontractors.auditing #subscreen{display:none}
+#app-sub .view{min-height:380px;padding:14px 18px 16px}#app-sub .side{padding:12px 10px}#subscreen .bar{padding-top:6px;padding-bottom:6px}#app-sub .todo{padding:8px 0}#app-sub .nums{margin-bottom:10px}#app-sub .view .lede{margin-bottom:10px}
+@media(max-width:860px){#app-sub .side{padding:6px}#app-sub .side div{grid-template-columns:repeat(4,minmax(0,1fr))}#app-sub .side button{justify-content:center;padding:0 4px;gap:7px}#app-sub .side em{margin:0;min-width:20px;height:20px;font-size:12px}#app-sub .view{min-height:0}}
+@media(min-width:620px) and (max-width:860px){#app-sub .nums{grid-template-columns:repeat(4,minmax(0,1fr))}#app-sub .nums div{display:block;padding:8px 12px}#app-sub .two{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}#app-sub .two.eq{grid-template-columns:repeat(2,minmax(0,1fr))}#app-sub .jobs{grid-template-columns:repeat(2,minmax(0,1fr))}#app-sub .qgrid{grid-template-columns:230px minmax(0,1fr)}}
+@media(max-width:700px){#subcontractors .eg{padding:10px 12px;gap:8px}#subcontractors .skip2{width:100%}#subcontractors .ask{margin-top:14px}#subcontractors .ask .btn{margin-top:12px}}
+@media(max-width:619px){#app-sub .side svg{display:none}#app-sub .side button{font-size:14px}#app-sub .view{padding:12px}#app-sub .bx{padding:12px 14px}#app-sub .bx.nightbx{padding:0}}
 .howend{margin-top:32px}
 .end{padding:56px 0!important}.end h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}.end .btn.ghost{margin-top:22px}.end img{max-width:300px;justify-self:center}
 .faq{gap:9px}.faq summary{padding:14px 20px;font-size:17px}.faq p{padding:0 20px 16px}
@@ -455,7 +463,7 @@ const route=h=>{const t=h?$(h):null,pg=t?.closest('[data-page]')?.dataset.page||
  if(ids.includes(h)){show(h);land(h).scrollIntoView(b)}else if(t&&!['top',pg].includes(h))t.scrollIntoView(b);else scrollTo({top:0,...b});mark()};
 const fromHash=()=>route(location.hash.slice(1));
 addEventListener('popstate',fromHash);
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.dataset.go||e.ctrlKey||e.metaKey||e.shiftKey)return;const h=a.getAttribute('href').slice(1);e.preventDefault();if(h==='audit-sub-wrap'){$(h).scrollIntoView();return}try{history.pushState(null,'','#'+h)}catch{}route(h)});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.dataset.go||e.ctrlKey||e.metaKey||e.shiftKey)return;const h=a.getAttribute('href').slice(1);e.preventDefault();try{history.pushState(null,'','#'+h)}catch{}route(h)});
 
 /* subcontractor demo: every company, person, number and address below is invented */
 const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
@@ -746,7 +754,10 @@ D.addEventListener('submit',async e=>{e.preventDefault();const F=e.target,f=new 
  catch{btn.disabled=false;btn.textContent='Try again';err.innerHTML='That didn\'t send. Try again, or email me at <a href="mailto:aj@whetora.com">aj@whetora.com</a>.'}});
 D.addEventListener('click',e=>{if(e.target===D||e.target.closest('[data-x]')){D.close?D.close():D.removeAttribute('open');return}const b=e.target.closest('.when button');if(!b)return;const d=b.dataset,sel=d.day?`[data-day="${d.day}"]`:d.t?`[data-t="${d.t}"]`:`[data-pg="${d.pg}"]`;
  if(d.pg)pg=Math.max(0,Math.min(pages()-1,pg+ +d.pg));if(d.day&&d.day!==pick.day)pick={day:d.day};if(d.t){pick.t=+d.t;B.querySelector('.err').textContent=''}if(d.pg)pick={day:days[pg*5]};drawWhen();B.querySelector(sel)?.focus({preventScroll:true})})}
-const jump=(app,panel)=>k=>{apps[app].to(k);$(panel).querySelector('.screen').scrollIntoView({block:'start'})};
+/* the subcontractor audit opens in the same space as the demo, so the section stays one screen tall */
+const auditSub=on=>{const p=$('subcontractors'),b=p.querySelector('.skip2');p.classList.toggle('auditing',on);b.setAttribute('aria-expanded',on);b.textContent=on?'Back to the demo':'Take the 1-minute audit'};
+document.querySelector('#subcontractors .skip2').addEventListener('click',()=>auditSub(!$('subcontractors').classList.contains('auditing')));
+const jump=(app,panel)=>k=>{auditSub(false);apps[app].to(k);$(panel).querySelector('.screen').scrollIntoView({block:'start'})};
 makeAudit('audit',anySvc,anyQs);makeAudit('audit-sub',subSvc,subQs,jump('sub','subcontractors'));makeAudit('audit-ref',refSvc,refQs,k=>{planTab(k);$('refurbishment').querySelector('.screen').scrollIntoView()});
 fromHash();
 /* links from the service pages, such as /?demo=lead%20finding, open the box straight away */
