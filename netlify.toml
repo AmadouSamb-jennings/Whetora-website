@@ -4,6 +4,11 @@
   directory = "netlify/functions"
 
 [[redirects]]
+  from = "/contractors"
+  to = "/demos/contractors/"
+  status = 301
+
+[[redirects]]
   from = "/blog"
   to = "/guides/"
   status = 301
